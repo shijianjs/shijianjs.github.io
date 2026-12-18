@@ -6,4 +6,4 @@ build
 
 # IDEA 项目图标（与 AGENTS.md 的约定一致）
 /.idea/*
-!/.idea/icon.svg
+!/.idea/icon.png

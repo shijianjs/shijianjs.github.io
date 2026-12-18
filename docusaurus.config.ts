@@ -13,7 +13,7 @@ const GITHUB_URL = 'https://github.com/shijianjs';
 const config: Config = {
   title: 'shijianjs',
   tagline: 'DuckDB extensions, Kotlin/JS wrappers, SiYuan plugins',
-  favicon: 'img/logo.svg',
+  favicon: 'img/favicon.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -83,7 +83,7 @@ const config: Config = {
       title: 'shijianjs',
       logo: {
         alt: 'shijianjs logo',
-        src: 'img/logo.svg',
+        src: 'img/logo.png',
       },
       items: [
         {
