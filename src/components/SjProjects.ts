@@ -197,6 +197,9 @@ export class SjProjects extends HTMLElementBase {
     const card = document.createElement('a');
     card.className = 'card';
     card.href = project.href;
+    // The cards leave this index for another site, so keep the index open.
+    card.target = '_blank';
+    card.rel = 'noopener noreferrer';
 
     const tile = document.createElement('span');
     tile.className = 'tile';
