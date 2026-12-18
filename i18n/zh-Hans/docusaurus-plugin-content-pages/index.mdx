@@ -1,0 +1,25 @@
+---
+title: shijianjs
+description: 'DuckDB 扩展、Kotlin/JS 封装、Kotlin Multiplatform 库与思源插件，所有项目汇集于此。'
+hide_table_of_contents: true
+wrapperClassName: dfk-home
+---
+
+import {registerDfkElements} from 'duckfn-docs-kit';
+import {registerSjElements} from '@site/src/components/SjProjects';
+
+{registerDfkElements()}
+{registerSjElements()}
+
+<dfk-hero
+  logo-src="/img/logo.svg"
+  title="shijianjs"
+  tagline="DuckDB 扩展、Kotlin/JS 封装、思源插件">
+
+<dfk-action kind="primary" href="#projects">项目</dfk-action>
+
+<dfk-action kind="secondary" href="https://github.com/shijianjs" icon="simple-icons:github">GitHub</dfk-action>
+
+</dfk-hero>
+
+<sj-projects id="projects" locale="zh-Hans" />

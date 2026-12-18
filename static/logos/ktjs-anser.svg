@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="towerGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#12c4ee"/>
+      <stop offset="1" stop-color="#0871fa"/>
+    </linearGradient>
+    <linearGradient id="diagonalGradient" gradientUnits="userSpaceOnUse" x1="239" y1="304" x2="341" y2="404">
+      <stop stop-color="#ffa5a8"/>
+      <stop offset="0.5" stop-color="#f8759c"/>
+      <stop offset="1" stop-color="#d34fe0"/>
+    </linearGradient>
+    <linearGradient id="lowerGradient" gradientUnits="userSpaceOnUse" x1="218" y1="561" x2="501" y2="894">
+      <stop stop-color="#064ce9"/>
+      <stop offset="1" stop-color="#10b0f5"/>
+    </linearGradient>
+    <linearGradient id="frameGradient" gradientUnits="userSpaceOnUse" x1="296" y1="326" x2="795" y2="815">
+      <stop stop-color="#e9e8ef"/>
+      <stop offset="0.6" stop-color="#d6d9e8"/>
+      <stop offset="1" stop-color="#e6e8f3"/>
+    </linearGradient>
+    <linearGradient id="screenGradient" gradientUnits="userSpaceOnUse" x1="319" y1="584" x2="778" y2="584">
+      <stop stop-color="#22252d"/>
+      <stop offset="1" stop-color="#1f2532"/>
+    </linearGradient>
+    <linearGradient id="funnelGradient" gradientUnits="userSpaceOnUse" x1="631" y1="451" x2="974" y2="451">
+      <stop stop-color="#10b8e8"/>
+      <stop offset="0.3" stop-color="#13b5f0"/>
+      <stop offset="0.65" stop-color="#6361ff"/>
+      <stop offset="1" stop-color="#b64ff0"/>
+    </linearGradient>
+    <linearGradient id="filterGradient" gradientUnits="userSpaceOnUse" x1="590" y1="285" x2="969" y2="285">
+      <stop stop-color="#e7e8f2"/>
+      <stop offset="1" stop-color="#efedf7"/>
+    </linearGradient>
+    <linearGradient id="filterGapGradient" gradientUnits="userSpaceOnUse" x1="600" y1="285" x2="831" y2="285">
+      <stop stop-color="#e7e8f2"/>
+      <stop offset="1" stop-color="#d5d8e8"/>
+    </linearGradient>
+    <linearGradient id="codeGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#20b43b"/>
+      <stop offset="1" stop-color="#1b9e3e"/>
+    </linearGradient>
+  </defs>
+
+
+
+  <g id="rear-rounded-panel">
+    <path fill="url(#towerGradient)" d="M73 513V222C73 174 90 137 121 108 153 80 184 74 235 74 282 73 315 77 340 97 371 120 385 152 385 194V527L278 790H212C124 790 73 741 73 650Z"/>
+  </g>
+
+  <g id="lower-trapezoid">
+    <path fill="url(#lowerGradient)" d="M166 653 325 502 879 553V619L577 819C582 850 562 881 530 892 518 896 505 895 490 895H402C370 895 351 886 330 862Z"/>
+  </g>
+
+  <g id="diagonal-ribbon">
+    <path fill="url(#diagonalGradient)" d="M74 510 487 98C502 82 516 77 536 77H651C672 77 685 82 692 98 699 114 695 129 680 144L141 684C115 710 118 742 142 766 156 780 174 787 198 789 161 789 132 780 110 762 78 736 58 698 56 650V568C56 543 61 526 74 510Z"/>
+  </g>
+
+  <g id="computer-display-frame">
+    <path fill="url(#frameGradient)" d="M345 316 784 355C810 357 823 373 823 398V760C823 787 808 803 782 804L354 820C318 821 295 799 295 765V364C295 334 315 314 345 316Z"/>
+  </g>
+
+  <g id="display">
+    <path fill="url(#screenGradient)" d="M318 402 782 435V764L359 802C335 803 318 785 318 761Z"/>
+  </g>
+
+  <g id="window-controls">
+    <path fill="#f74b36" d="M391 363C391 377 381 388 368 388 355 388 344 377 344 363 344 350 355 339 368 339 381 339 391 350 391 363Z"/>
+    <path fill="#ffc51a" d="M453 369C453 382 443 393 430 393 418 393 408 382 408 369 408 356 418 345 430 345 443 345 453 356 453 369Z"/>
+    <path fill="#20b03b" d="M516 373C516 386 506 397 493 397 481 397 471 386 471 373 471 360 481 349 493 349 506 349 516 360 516 373Z"/>
+  </g>
+
+  <g id="command-symbol">
+    <path fill="#e9e8f0" d="M366 453C370 449 376 449 380 453L416 490C422 496 422 503 416 509L380 544C376 548 370 548 366 544 362 540 362 534 366 530L397 498 366 467C362 463 362 457 366 453Z"/>
+    <path fill="#e9e8f0" d="M449 527H489C495 527 500 532 500 538 500 544 495 548 489 548H449C443 548 438 544 438 538 438 532 443 527 449 527Z"/>
+  </g>
+
+  <g id="screen-code">
+    <path fill="#f13f2e" d="M375 576H509C516 576 521 581 521 588 521 594 516 599 509 599H375C368 599 363 594 363 588 363 581 368 576 375 576Z"/>
+    <path fill="#171a1e" d="M547 577H627C633 577 638 582 638 588 638 594 633 600 627 600H547C541 600 536 594 536 588 536 582 541 577 547 577Z"/>
+    <path fill="#20b13b" d="M375 617H586C592 617 598 622 598 629 598 635 592 641 586 641H375C368 641 363 635 363 629 363 622 368 617 375 617Z"/>
+    <path fill="#1b6cf5" d="M375 658H544C550 658 556 664 556 670 556 677 550 682 544 682H375C368 682 363 677 363 670 363 664 368 658 375 658Z"/>
+    <path fill="#ffc20f" d="M375 701H527C533 701 538 706 538 713 538 719 533 724 527 724H375C368 724 363 719 363 713 363 706 368 701 375 701Z"/>
+    <path fill="#c632e2" d="M375 742H588C594 742 599 747 599 754 599 760 594 766 588 766H375C368 766 363 760 363 754 363 747 368 742 375 742Z"/>
+  </g>
+
+  <g id="filter-panel">
+    <path fill="url(#filterGradient)" d="M685 596 901 622C927 625 946 646 944 672L915 895C912 919 895 933 871 929L632 897C608 894 592 873 596 849L642 630C646 608 662 594 685 596Z"/>
+  </g>
+
+  <g id="code-symbols">
+    <path fill="#1b6cf6" d="M727 686C732 683 738 685 741 690 744 695 742 701 737 704L706 721 730 744C734 749 734 755 730 759 725 764 719 763 715 759L685 729C679 723 680 715 687 711Z"/>
+    <path fill="#1b6cf6" d="M783 675C786 669 792 667 797 670 802 673 804 679 801 684L760 775C757 781 751 783 746 780 741 778 738 772 741 766Z"/>
+    <path fill="#1b6cf6" d="M815 694C819 690 825 690 829 694L861 727C867 733 867 741 860 746L818 773C813 776 807 775 803 770 800 765 801 758 806 755L840 735 814 709C810 705 810 698 815 694Z"/>
+    <path fill="#aec0e9" d="M660 784 861 812C867 813 872 819 871 825 870 832 865 837 858 836L657 808C651 807 646 801 647 795 648 788 653 783 660 784Z"/>
+    <path fill="#aec0e9" d="M652 824 807 845C813 846 818 852 817 858 816 865 810 870 804 869L649 847C642 846 638 840 639 834 640 827 646 823 652 824Z"/>
+  </g>
+
+  <g id="filter-funnel">
+    <path fill="url(#funnelGradient)" d="M630 424C630 397 698 380 787 379 877 378 971 388 972 424V443C972 460 963 474 949 488L841 596C834 602 831 607 831 614V627C831 642 814 650 794 650 772 650 755 640 755 625V614C755 606 752 599 745 592L648 482C636 469 630 455 630 440Z"/>
+    <path fill="#0e2d9f" d="M952 418C952 433 881 445 791 445 703 445 647 433 647 417 647 402 705 390 792 390 881 390 952 402 952 418Z"/>
+  </g>
+
+  <g id="filter-dispenser">
+    <path fill="url(#filterGradient)" d="M630 420C630 395 686 380 777 379 867 377 971 387 972 420 974 445 879 461 791 461 703 461 629 444 630 420Z"/>
+  </g>
+
+  <g id="dispenser-inlet-stream">
+    <path fill="#16b9f1" d="M775 309 814 305C825 332 829 355 828 376 834 372 841 372 846 377 851 382 848 389 844 394L811 429C805 435 798 432 794 427L766 389C762 384 762 379 765 375 769 370 775 371 780 374L786 375C789 355 783 330 775 309Z"/>
+  </g>
+
+  <g id="floating-filter-window">
+    <path fill="url(#filterGradient)" d="M617 244 943 200C957 197 969 207 969 221V267C969 282 959 292 945 294L621 331C605 333 591 322 591 307V271C591 257 602 246 617 244Z"/>
+    <g id="incoming-filter-segments">
+      <path fill="#24272e" d="M615 264 636 261C642 260 646 264 646 270V295C646 302 643 307 637 308L617 311C611 312 607 308 607 302V275C607 269 609 265 615 264Z"/>
+      <path fill="#f34831" d="M660 257 679 255C685 254 689 258 689 264V293C689 300 686 304 680 305L660 307C654 308 650 304 650 298V270C650 263 653 258 660 257Z"/>
+      <path fill="#25b34b" d="M703 252 721 250C727 249 731 252 731 258V288C731 295 728 299 722 300L704 302C698 303 694 299 694 293V264C694 257 697 253 703 252Z"/>
+      <path fill="#ffc51d" d="M745 247 763 245C769 244 773 247 773 253V284C773 290 770 294 764 295L746 297C740 298 736 294 736 288V260C736 253 739 248 745 247Z"/>
+      <path fill="#1c6bfa" d="M786 242 805 240C811 239 814 242 814 248V279C814 285 811 289 805 290L787 292C781 293 777 289 777 283V254C777 247 780 243 786 242Z"/>
+      <path fill="#c14cf0" d="M829 236 847 234C853 233 857 237 857 243V274C857 280 854 284 848 285L830 287C824 288 820 284 820 278V248C820 241 822 237 829 236Z"/>
+      <path fill="#18b8ee" d="M872 230 891 228C897 227 901 231 901 237V268C901 274 898 278 892 279L873 281C867 282 863 278 863 272V243C863 236 866 231 872 230Z"/>
+      <path fill="#d8dbe9" d="M916 225 935 223C941 222 945 226 945 232V260C945 267 942 271 936 272L917 274C911 275 907 271 907 265V237C907 230 910 226 916 225Z"/>
+    </g>
+  </g>
+</svg>

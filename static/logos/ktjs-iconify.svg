@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg40"
+   sodipodi:docname="ktjs-iconify-logo.png_00001_.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview40"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.7890625"
+     inkscape:cx="511.36634"
+     inkscape:cy="512"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg40" />
+  <defs
+     id="defs7">
+    <linearGradient
+       id="ribbon-gradient"
+       x1="112"
+       y1="783"
+       x2="602"
+       y2="176"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#ce68ed"
+         id="stop1" />
+      <stop
+         offset=".48"
+         stop-color="#f153b5"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#ffc400"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="lower-ribbon-gradient"
+       x1="205"
+       y1="697"
+       x2="607"
+       y2="817"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#087cf5"
+         id="stop4" />
+      <stop
+         offset="1"
+         stop-color="#0cc9e9"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       id="card-surface"
+       x1="530"
+       y1="331"
+       x2="940"
+       y2="758"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#f1eef2"
+         id="stop6" />
+      <stop
+         offset="1"
+         stop-color="#faf9f7"
+         id="stop7" />
+    </linearGradient>
+  </defs>
+  <g
+     id="calendar-frame">
+    <path
+       fill="#3986f3"
+       d="M355 202H878C902 202 920 219 920 244V758C920 789 897 810 868 810H355Z"
+       id="path7" />
+    <path
+       fill="#2169e2"
+       d="M355 228H878C934 228 970 256 970 296V711C970 750 943 777 905 777H355Z"
+       id="path8" />
+    <path
+       fill="url(#card-surface)"
+       d="M355 326H906C934 326 954 346 954 374V710C954 739 934 758 906 758H355Z"
+       id="path9" />
+  </g>
+  <g
+     id="calendar-binding">
+    <path
+       fill="#0dafe8"
+       d="M85 556V261C85 195 151 136 224 136H276C324 136 363 168 363 214V281Z"
+       id="path10" />
+    <path
+       fill="#00a9ef"
+       d="M85 261C85 218 110 183 145 159 109 186 93 219 93 264V546L85 556Z"
+       id="path11" />
+  </g>
+  <g
+     id="calendar-date-tiles"
+     fill="#e2e5f4">
+    <rect
+       x="511"
+       y="353"
+       width="127"
+       height="118"
+       rx="25"
+       id="rect11" />
+    <rect
+       x="660"
+       y="353"
+       width="124"
+       height="118"
+       rx="25"
+       id="rect12" />
+    <rect
+       x="806"
+       y="353"
+       width="123"
+       height="118"
+       rx="25"
+       id="rect13" />
+    <rect
+       x="511"
+       y="480"
+       width="127"
+       height="118"
+       rx="25"
+       id="rect14" />
+    <rect
+       x="806"
+       y="480"
+       width="123"
+       height="118"
+       rx="25"
+       id="rect15" />
+    <rect
+       x="526"
+       y="609"
+       width="112"
+       height="117"
+       rx="25"
+       id="rect16" />
+    <rect
+       x="661"
+       y="609"
+       width="123"
+       height="117"
+       rx="25"
+       id="rect17" />
+  </g>
+  <g
+     id="calendar-emblem">
+    <path
+       fill="#0c7bf0"
+       d="M569 370C572 367 576 367 580 370L616 402C622 407 619 414 613 414H610C608 414 607 416 607 418V443C607 447 604 450 600 450H590C586 450 583 447 583 443V428C583 425 581 423 579 423H568C565 423 564 425 564 428V443C564 447 561 450 557 450H546C541 450 538 447 538 443V415C532 415 526 411 530 406Z"
+       id="path17" />
+    <path
+       fill="#0c7bf0"
+       d="M714 375C714 363 732 363 733 375L734 378C736 382 740 384 744 381 752 376 759 385 754 392L752 395C750 398 751 401 754 402 767 403 767 419 754 421L752 422C749 424 749 427 752 430 758 438 749 446 742 441L738 439C735 437 732 439 732 442 733 455 714 456 714 444L713 441C712 438 708 437 705 439 697 446 686 437 691 429L693 426C695 423 693 420 690 420 678 419 677 402 690 401L693 400C695 398 694 395 692 393 686 385 694 376 702 381L705 383C709 385 713 382 713 379Z"
+       id="path18" />
+    <circle
+       cx="721"
+       cy="410"
+       r="14"
+       fill="#e8e7f4"
+       id="circle18" />
+    <path
+       fill="#0c7bf0"
+       d="M860 382C844 365 822 378 828 401 831 417 849 432 864 445 867 448 871 448 874 445 890 430 908 416 910 401 913 380 893 365 876 378L869 383C867 385 863 385 860 382Z"
+       id="path19" />
+    <path
+       fill="#0c7bf0"
+       d="M860 504C860 495 876 495 877 504 892 507 897 520 897 540 897 549 899 552 903 555 910 559 908 568 900 568H839C830 568 828 560 834 555 840 552 841 548 841 539 841 519 846 507 860 504Z"
+       id="path20" />
+    <rect
+       x="858"
+       y="572"
+       width="22"
+       height="10"
+       rx="5"
+       fill="#0c7bf0"
+       id="rect20" />
+    <path
+       fill="#e0b3f7"
+       d="M834 609H900C916 609 929 622 929 638V692C929 710 916 723 900 723H834C818 723 806 710 806 692V638C806 622 818 609 834 609Z"
+       id="path21" />
+    <path
+       fill="#0c7bf0"
+       d="M696 631H711C716 631 719 634 721 638 722 640 724 640 727 640H752C759 640 763 644 763 651V687C763 694 759 699 752 699H696C690 699 686 695 686 689V641C686 635 690 631 696 631Z"
+       id="path22" />
+  </g>
+  <g
+     id="image-tile">
+    <rect
+       x="529"
+       y="499"
+       width="92"
+       height="86"
+       rx="17"
+       fill="#9560e9"
+       id="rect22" />
+    <circle
+       cx="555"
+       cy="524"
+       r="10"
+       fill="#f5f3f7"
+       id="circle22" />
+    <path
+       fill="#f5f3f7"
+       d="M547 558 557 545C560 541 563 541 567 544L571 548C574 551 577 551 579 548L584 541C587 537 591 538 594 542L605 559C609 565 606 570 600 570H549C542 570 540 564 547 558Z"
+       id="path23" />
+  </g>
+  <g
+     id="rating-badge">
+    <circle
+       cx="587"
+       cy="655"
+       r="31"
+       fill="#0b7bf0"
+       id="circle23" />
+    <circle
+       cx="587"
+       cy="655"
+       r="19"
+       fill="#e8e5f0"
+       id="circle24" />
+    <path
+       fill="#0b7bf0"
+       d="M599 676C597 673 596 671 594 668L587 660C586 658 586 655 586 652 586 645 581 640 575 640 568 640 562 645 562 652 562 661 568 668 575 668 578 668 580 667 582 665L613 697C616 700 621 701 625 697 628 694 628 690 625 687Z"
+       id="path24" />
+  </g>
+  <g
+     id="completion-arrow">
+    <path
+       fill="#0c7bf0"
+       d="M862 382C875 367 895 371 906 386 912 394 911 404 906 413 898 426 883 438 874 445 871 448 868 448 865 445 853 435 838 421 831 408 826 399 827 389 833 381 842 369 855 370 862 382Z"
+       id="path30" />
+  </g>
+  <g
+     id="backing-cards">
+    <path
+       fill="#fbb900"
+       d="M479 160C494 141 511 132 532 132L637 131C673 131 696 153 692 184 691 195 686 205 677 214L514 376C499 391 482 391 467 376L414 329Z"
+       id="path31" />
+    <path
+       fill="url(#lower-ribbon-gradient)"
+       d="M380 492 660 800C688 832 685 864 662 884 650 894 637 897 620 897L428 897C404 897 383 886 369 868L176 687Z"
+       id="path32" />
+  </g>
+  <g
+     id="foreground-ribbon">
+    <path
+       fill="url(#ribbon-gradient)"
+       d="M 95,535 488,151 c 15,-16 30,-19 50,-19 h 99 c 35,0 57,21 56,48 0,15 -7,27 -19,39 0,0 -485.95545,599.12871 -530,605 -44.044554,5.87129 -81,-47 -81,-99 V 605 c 0,-29 11,-51 32,-70 z"
+       id="path33"
+       sodipodi:nodetypes="ccsscczssc" />
+  </g>
+  <g
+     id="star-topper">
+    <path
+       fill="#ffb900"
+       d="M760 113 772 86C778 74 785 68 795 68 807 68 815 75 821 87L833 113 863 119C877 122 885 130 885 142 885 151 879 159 869 166L849 181 855 216C857 224 854 228 846 228H816C811 228 807 225 803 222L795 218 786 223C782 226 778 228 773 228H743C735 228 732 224 734 216L739 181 719 166C709 159 704 151 705 142 706 130 714 123 727 120Z"
+       id="path34" />
+  </g>
+  <g
+     id="celebration-rays"
+     fill="#ffb900">
+    <path
+       d="M898 109 915 78C920 69 928 64 936 71 945 77 946 87 939 94L912 120C908 124 902 124 898 121 893 118 893 115 898 109Z"
+       id="path35" />
+    <path
+       d="M919 138 959 128C968 126 974 130 976 138 979 147 975 154 966 156L923 160C915 161 911 158 910 151 908 144 911 140 919 138Z"
+       id="path36" />
+    <path
+       d="M900 173C905 169 910 171 915 175L940 195C948 201 951 209 944 216 938 223 929 223 923 216L899 188C894 182 894 177 900 173Z"
+       id="path37" />
+  </g>
+  <g
+     id="celebration-bulbs">
+    <circle
+       cx="765"
+       cy="278"
+       r="26"
+       fill="#ff123c"
+       id="circle37" />
+    <circle
+       cx="836"
+       cy="278"
+       r="26"
+       fill="#ffbf00"
+       id="circle38" />
+    <circle
+       cx="904"
+       cy="278"
+       r="26"
+       fill="#119e2c"
+       id="circle39" />
+  </g>
+  <g
+     id="share-flag">
+    <path
+       fill="#0c7cf1"
+       d="M817 728C815 715 822 703 833 697 840 693 847 695 855 699L958 751C971 758 978 769 975 781 973 791 965 797 952 800L976 832C987 847 985 861 974 874 961 888 945 891 932 877L899 841 893 851C882 866 863 864 854 850 851 846 849 841 847 835Z"
+       id="path39" />
+    <path
+       fill="#fff"
+       d="M832 725C829 714 836 705 847 710L950 762C959 766 964 772 960 778 958 782 951 784 942 787L927 791 964 838C972 847 972 855 964 863 956 871 947 872 940 864L899 815 893 825C888 833 882 844 874 845 868 846 865 841 862 831Z"
+       id="path40" />
+  </g>
+  <g
+     id="comment-badge">
+    <path
+       fill="#0b7cf1"
+       d="M380 704 493 676C521 669 544 685 550 712L574 822C581 854 566 880 536 887L427 912C398 919 371 904 364 876L340 765C333 736 349 711 380 704Z"
+       id="path25" />
+    <path
+       fill="#fff"
+       d="M385 716 495 687C516 682 534 694 539 715L562 824C568 847 556 867 533 873L425 899C402 904 383 893 378 871L353 762C347 740 360 722 385 716Z"
+       id="path26" />
+    <path
+       fill="#0b7cf1"
+       d="M438 725C441 722 444 721 448 722L499 736C504 737 506 741 502 745L464 782C461 785 458 786 454 785L402 771C397 770 397 766 400 762Z"
+       id="path27" />
+    <path
+       fill="#0b7cf1"
+       d="M398 780 453 794C457 795 459 798 459 801L469 850C470 856 467 859 462 857L412 845C408 844 405 842 404 838L394 787C393 782 394 779 398 780Z"
+       id="path28" />
+    <path
+       fill="#0b7cf1"
+       d="M510 750C512 748 514 748 515 752L527 809C528 812 527 815 525 817L487 852C484 855 480 854 479 850L467 799C466 795 467 793 470 790Z"
+       id="path29" />
+  </g>
+</svg>

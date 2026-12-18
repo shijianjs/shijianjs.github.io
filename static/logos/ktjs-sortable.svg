@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg64"
+   sodipodi:docname="ktjs-sortable.png_00002_-20261209-145938.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview64"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.7890625"
+     inkscape:cx="428.9901"
+     inkscape:cy="643.80198"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg64" />
+  <defs
+     id="defs27">
+    <linearGradient
+       id="upright-ribbon-shading"
+       x1="0"
+       y1="82"
+       x2="0"
+       y2="809"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0eaff0"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#008ff8"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="return-ribbon-shading"
+       x1="0"
+       y1="138"
+       x2="0"
+       y2="809"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#137ff4"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#0745ce"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="folder-depth-shading"
+       x1="117"
+       y1="709"
+       x2="309"
+       y2="709"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#104bd1"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#078ff6"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="folder-front-shading"
+       x1="0"
+       y1="479"
+       x2="0"
+       y2="910"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#008ff9"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#08c0f3"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="upper-document-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#faf8fa"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#f2eff5"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       id="lower-document-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#faf8fa"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#f2eff5"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="document-ellipsis-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#5a9bdf"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#3b8bdf"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="check-tile-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#00a9f8"
+         id="stop15" />
+      <stop
+         offset="1"
+         stop-color="#00a0f2"
+         id="stop16" />
+    </linearGradient>
+    <linearGradient
+       id="check-tile-ink-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#a345e7"
+         id="stop17" />
+      <stop
+         offset="1"
+         stop-color="#9745e8"
+         id="stop18" />
+    </linearGradient>
+    <linearGradient
+       id="arrow-gliders-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#08aaf5"
+         id="stop19" />
+      <stop
+         offset="1"
+         stop-color="#0aa7f5"
+         id="stop20" />
+    </linearGradient>
+    <linearGradient
+       id="check-gliders-ink-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#f0f1f6"
+         id="stop21" />
+      <stop
+         offset="1"
+         stop-color="#faf8fb"
+         id="stop22" />
+    </linearGradient>
+    <linearGradient
+       id="check-up-ink-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#0ba5f5"
+         id="stop23" />
+      <stop
+         offset="1"
+         stop-color="#0b9ff5"
+         id="stop24" />
+    </linearGradient>
+    <linearGradient
+       id="diagonal-ribbon-shading"
+       x1="0"
+       y1="1"
+       x2="1"
+       y2="0">
+      <stop
+         offset="0"
+         stop-color="#d94fe5"
+         id="stop25" />
+      <stop
+         offset="0.55"
+         stop-color="#ff5cae"
+         id="stop26" />
+      <stop
+         offset="1"
+         stop-color="#ffbd0b"
+         id="stop27" />
+    </linearGradient>
+  </defs>
+  <g
+     id="rear-ascending-ribbon">
+    <path
+       fill="url(#upright-ribbon-shading)"
+       d="M 70,530 V 227 c 0,-51 21,-89 63,-117 35,-23 77,-32 120,-32 45,-1 77,9 99,34 17,19 24,43 24,72 v 33 L 358,479 321.47525,809 132.80198,808.68317 C 116.82848,808.65634 89.930693,776.86139 72.930693,741.86139 59.930693,714.86139 59,687 59,650 Z"
+       id="path27"
+       sodipodi:nodetypes="cscccscccsccc" />
+  </g>
+  <g
+     id="rear-folded-ribbon" />
+  <g
+     id="diagonal-folded-ribbon">
+    <path
+       fill="url(#folder-front-shading)"
+       d="M355 480 605 802C623 823 631 842 626 863 620 889 599 908 569 910 560 911 550 911 539 911H441C409 911 388 900 366 876L175 662Z"
+       id="path30" />
+  </g>
+  <g
+     id="document-mount">
+    <path
+       fill="#b2c8e9"
+       d="M376 227H829C877 227 902 251 905 297L924 690C927 761 901 808 840 808H440C387 808 355 779 355 726V282C355 256 361 239 376 227Z"
+       id="path31" />
+  </g>
+  <g
+     id="document-placeholders">
+    <g
+       id="upper-document">
+      <path
+         fill="url(#upper-document-shading)"
+         d="M479 317 833 282C852 280 863 289 865 307L875 401C877 419 869 431 851 433L493 474C475 477 463 466 461 449L454 351C452 331 461 319 479 317Z"
+         id="path32" />
+    </g>
+    <g
+       id="middle-document">
+      <path
+         fill="url(#lower-document-shading)"
+         d="M499 485 868 441C886 438 896 447 898 465L906 540C908 559 900 571 882 574L510 615C491 618 481 608 479 590L471 515C469 498 479 487 499 485Z"
+         id="path33" />
+    </g>
+    <g
+       id="lower-document">
+      <path
+         fill="url(#lower-document-shading)"
+         d="M508 639 874 607C893 605 904 615 906 633L914 718C916 738 906 753 887 755L519 787C501 790 491 779 489 761L481 670C479 652 489 641 508 639Z"
+         id="path34" />
+    </g>
+  </g>
+  <g
+     id="document-marks"
+     fill="url(#document-ellipsis-shading)">
+    <g
+       id="upper-document-ellipsis">
+      <ellipse
+         cx="502"
+         cy="385"
+         rx="7"
+         ry="7"
+         id="ellipse34" />
+      <ellipse
+         cx="525"
+         cy="382"
+         rx="7"
+         ry="7"
+         id="ellipse35" />
+      <ellipse
+         cx="504"
+         cy="405"
+         rx="7"
+         ry="7"
+         id="ellipse36" />
+      <ellipse
+         cx="527"
+         cy="401"
+         rx="7"
+         ry="7"
+         id="ellipse37" />
+      <ellipse
+         cx="506"
+         cy="425"
+         rx="7"
+         ry="7"
+         id="ellipse38" />
+      <ellipse
+         cx="529"
+         cy="421"
+         rx="7"
+         ry="7"
+         id="ellipse39" />
+    </g>
+    <g
+       id="middle-document-ellipsis">
+      <ellipse
+         cx="517"
+         cy="527"
+         rx="7"
+         ry="7"
+         id="ellipse40" />
+      <ellipse
+         cx="539"
+         cy="523"
+         rx="7"
+         ry="7"
+         id="ellipse41" />
+      <ellipse
+         cx="519"
+         cy="546"
+         rx="7"
+         ry="7"
+         id="ellipse42" />
+      <ellipse
+         cx="541"
+         cy="543"
+         rx="7"
+         ry="7"
+         id="ellipse43" />
+      <ellipse
+         cx="520"
+         cy="566"
+         rx="7"
+         ry="7"
+         id="ellipse44" />
+      <ellipse
+         cx="543"
+         cy="563"
+         rx="7"
+         ry="7"
+         id="ellipse45" />
+    </g>
+    <g
+       id="lower-document-ellipsis">
+      <ellipse
+         cx="528"
+         cy="681"
+         rx="7"
+         ry="7"
+         id="ellipse46" />
+      <ellipse
+         cx="550"
+         cy="679"
+         rx="7"
+         ry="7"
+         id="ellipse47" />
+      <ellipse
+         cx="530"
+         cy="701"
+         rx="7"
+         ry="7"
+         id="ellipse48" />
+      <ellipse
+         cx="553"
+         cy="699"
+         rx="7"
+         ry="7"
+         id="ellipse49" />
+      <ellipse
+         cx="532"
+         cy="722"
+         rx="7"
+         ry="7"
+         id="ellipse50" />
+      <ellipse
+         cx="555"
+         cy="720"
+         rx="7"
+         ry="7"
+         id="ellipse51" />
+    </g>
+  </g>
+  <g
+     id="document-emphasis-marks"
+     fill="#b2c8e9">
+    <path
+       d="M674 362 800 348C806 347 811 351 812 356 813 362 809 367 803 368L677 381C671 382 666 378 666 373 665 367 668 363 674 362Z"
+       id="path51" />
+    <path
+       d="M678 397 743 390C749 389 754 393 755 398 756 404 752 409 746 410L681 417C675 418 670 414 669 408 668 402 672 398 678 397Z"
+       id="path52" />
+    <path
+       d="M683 502 802 488C808 487 813 491 814 496 815 502 811 507 805 508L686 521C680 522 675 518 674 513 673 507 677 503 683 502Z"
+       id="path53" />
+    <path
+       d="M686 537 758 529C764 528 768 532 769 538 770 543 766 548 760 549L688 556C682 557 677 553 676 548 675 542 680 538 686 537Z"
+       id="path54" />
+    <path
+       d="M695 673 810 663C816 662 821 666 821 672 822 678 818 682 812 683L697 693C691 694 686 690 685 684 684 678 688 674 695 673Z"
+       id="path55" />
+    <path
+       d="M696 709 759 704C765 703 770 707 770 713 771 718 767 723 761 724L698 729C692 730 687 726 686 720 685 714 689 710 696 709Z"
+       id="path56" />
+  </g>
+  <g
+     id="spreadsheet-tile-emblems">
+    <path
+       fill="url(#check-tile-shading)"
+       d="M578 360 611 355C622 354 629 360 631 371L635 411C637 422 630 430 619 431L585 435C574 436 566 430 564 419L559 380C558 370 566 362 578 360Z"
+       id="path57" />
+    <path
+       fill="url(#check-tile-ink-shading)"
+       d="M592 503 623 500C634 498 642 504 643 515L647 554C649 565 642 572 631 573L599 576C588 577 580 571 578 560L574 522C573 511 580 504 592 503Z"
+       id="path58" />
+    <path
+       fill="#ffbf0b"
+       d="M602 667 634 664C645 663 652 669 654 680L657 719C659 730 652 738 641 740L608 743C597 744 589 738 587 727L584 688C582 677 590 669 602 667Z"
+       id="path59" />
+  </g>
+  <g
+     id="diagonal-rising-ribbon">
+    <path
+       fill="url(#diagonal-ribbon-shading)"
+       d="M541 73H667C688 73 703 83 709 100 714 115 708 129 696 141L135 809C102 805 77 785 59 752 42 720 39 688 39 650V608C39 577 47 556 70 530L491 96C505 81 520 73 541 73Z"
+       id="path60" />
+  </g>
+  <g
+     id="upward-transfer-arrow">
+    <path
+       fill="url(#arrow-gliders-shading)"
+       d="M919 340C926 332 934 331 942 339L984 382C991 389 993 396 986 402 980 408 970 406 961 403L963 464C964 474 956 482 946 482H927C917 482 910 475 910 465L908 404C899 408 890 410 883 404 875 398 876 390 883 382Z"
+       id="path61" />
+  </g>
+  <g
+     id="returning-transfer-arrow">
+    <path
+       fill="url(#check-up-ink)"
+       d="M918 606C918 594 925 589 936 589H948C959 589 965 595 966 606L967 655C977 652 985 654 991 661 996 668 993 675 987 682L950 720C942 728 935 727 928 720L889 680C882 673 881 666 887 659 894 652 904 651 918 657Z"
+       id="path62" />
+  </g>
+  <g
+     id="pointing-hand-cuff">
+    <path
+       fill="url(#check-gliders-ink-shading)"
+       stroke="#07518e"
+       stroke-linejoin="round"
+       d="M809 593 793 548C790 539 792 532 799 528 806 524 814 527 818 535 821 540 823 546 825 552 831 547 838 545 845 548 848 549 851 551 853 554 858 547 866 546 873 550 879 553 881 559 883 566L891 591C896 606 893 619 884 631 875 642 861 647 846 649 837 650 831 648 824 642L790 612C783 606 780 599 784 592 787 585 794 582 801 584Z"
+       stroke-width="7"
+       id="path63" />
+    <path
+       fill="none"
+       stroke="#07518e"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       d="M804 588C806 589 808 591 809 593M825 552C827 559 829 566 831 572M853 554C855 560 856 565 857 569"
+       stroke-width="7"
+       id="path64" />
+  </g>
+</svg>

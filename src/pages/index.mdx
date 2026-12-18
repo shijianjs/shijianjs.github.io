@@ -1,0 +1,25 @@
+---
+title: shijianjs
+description: 'DuckDB extensions, Kotlin/JS wrappers, Kotlin Multiplatform libraries and SiYuan plugins — every project in one place.'
+hide_table_of_contents: true
+wrapperClassName: dfk-home
+---
+
+import {registerDfkElements} from 'duckfn-docs-kit';
+import {registerSjElements} from '@site/src/components/SjProjects';
+
+{registerDfkElements()}
+{registerSjElements()}
+
+<dfk-hero
+  logo-src="/img/logo.svg"
+  title="shijianjs"
+  tagline="DuckDB extensions, Kotlin/JS wrappers, SiYuan plugins">
+
+<dfk-action kind="primary" href="#projects">Projects</dfk-action>
+
+<dfk-action kind="secondary" href="https://github.com/shijianjs" icon="simple-icons:github">GitHub</dfk-action>
+
+</dfk-hero>
+
+<sj-projects id="projects" locale="en" />

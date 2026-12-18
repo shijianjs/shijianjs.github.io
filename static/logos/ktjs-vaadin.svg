@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg44"
+   sodipodi:docname="ktjs-vaadin-logo.png_00001_-20261209-145956.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview44"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.7890625"
+     inkscape:cx="512"
+     inkscape:cy="512"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="gold-ribbon-tail" />
+  <defs
+     id="defs24">
+    <linearGradient
+       id="rear-ribbon-shading"
+       x1="151"
+       y1="183"
+       x2="332"
+       y2="503"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#2bbcf0"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#155ff5"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="window-frame-shading"
+       x1="356"
+       y1="559"
+       x2="957"
+       y2="559"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#2149f5"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#087cff"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="rear-tail-shadow"
+       x1="205"
+       y1="671"
+       x2="205"
+       y2="788"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0d2498"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#103fe8"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="document-surface"
+       x1="389"
+       y1="530"
+       x2="943"
+       y2="530"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#faf8f9"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#faf8f9"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="document-header"
+       x1="646"
+       y1="346"
+       x2="901"
+       y2="501"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#a4cdf9"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#83bdf4"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       id="document-footer"
+       x1="646"
+       y1="604"
+       x2="901"
+       y2="604"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#9bc6f3"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#a5cef8"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="lower-ribbon-shading"
+       x1="211"
+       y1="642"
+       x2="628"
+       y2="642"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0a37d5"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#00e3ed"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="ribbon-fold-shadow"
+       x1="200.38614"
+       y1="679.74255"
+       x2="248.54454"
+       y2="766.45544"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#001c7e"
+         stop-opacity="0"
+         id="stop15"
+         style="stop-color:#002bc2;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#001b87"
+         stop-opacity="1"
+         id="stop16"
+         style="stop-color:#4066ff;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="ribbon-bright-sweep"
+       x1="187"
+       y1="702"
+       x2="716"
+       y2="168"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#a15ce0"
+         id="stop17" />
+      <stop
+         offset="0.49"
+         stop-color="#f14ed7"
+         id="stop18" />
+      <stop
+         offset="1"
+         stop-color="#ffc400"
+         id="stop19" />
+    </linearGradient>
+    <linearGradient
+       id="chart-shading"
+       x1="679"
+       y1="579"
+       x2="830"
+       y2="790"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#419df8"
+         id="stop20" />
+      <stop
+         offset="0.65"
+         stop-color="#0c53f3"
+         id="stop21" />
+      <stop
+         offset="1"
+         stop-color="#0c50f0"
+         id="stop22" />
+    </linearGradient>
+    <linearGradient
+       id="chart-raised-arm"
+       x1="855"
+       y1="800"
+       x2="947"
+       y2="568"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0c83fa"
+         id="stop23" />
+      <stop
+         offset="1"
+         stop-color="#00d1eb"
+         id="stop24" />
+    </linearGradient>
+  </defs>
+  <g
+     id="rear-fold">
+    <path
+       fill="url(#rear-ribbon-shading)"
+       d="M100 541V262C100 203 147 158 205 158H305C339 158 361 183 361 219V292L203 664Z"
+       id="path24" />
+  </g>
+  <g
+     id="browser-frame">
+    <path
+       fill="url(#window-frame-shading)"
+       d="m 361,227 h 525 c 44,0 73,28 73,71 V 758 H 149 c -38,0 -49,-17 -49,-54 V 541 L 360.70339,297.63278 Z"
+       id="path25"
+       sodipodi:nodetypes="csscssccc" />
+  </g>
+  <g
+     id="browser-controls">
+    <path
+       fill="#fa4d7b"
+       d="M799 292C799 302 791 309 782 309 772 309 764 302 764 292 764 283 772 274 782 274 791 274 799 283 799 292Z"
+       id="path26" />
+    <path
+       fill="#ffc21a"
+       d="M859 292C859 302 851 309 842 309 833 309 825 302 825 292 825 283 833 274 842 274 851 274 859 283 859 292Z"
+       id="path27" />
+    <path
+       fill="#3ec78b"
+       d="M918 292C918 302 910 309 901 309 892 309 884 302 884 292 884 283 892 274 901 274 910 274 918 283 918 292Z"
+       id="path28" />
+  </g>
+  <g
+     id="browser-content">
+    <path
+       fill="url(#document-surface)"
+       d="M388 346H943V735H388Z"
+       id="path29" />
+    <g
+       id="browser-text-lines"
+       fill="#8bbaf0">
+      <path
+         d="M484 383H573C584 383 592 391 592 402V415C592 426 584 434 573 434H484C473 434 465 426 465 415V402C465 391 473 383 484 383Z"
+         id="path30" />
+      <path
+         d="M479 464H576C585 464 592 470 592 479 592 487 585 494 576 494H479C470 494 463 487 463 479 463 470 470 464 479 464Z"
+         id="path31" />
+      <path
+         d="M479 525H576C585 525 592 531 592 540 592 549 585 555 576 555H479C470 555 463 549 463 540 463 531 470 525 479 525Z"
+         id="path32" />
+      <path
+         d="M479 585H576C585 585 592 592 592 601 592 609 585 616 576 616H479C470 616 463 609 463 601 463 592 470 585 479 585Z"
+         id="path33" />
+    </g>
+    <g
+       id="browser-content-panels"
+       fill="url(#document-header)">
+      <path
+         d="M667 383H895C907 383 916 392 916 404V481C916 493 907 502 895 502H667C655 502 646 493 646 481V404C646 392 655 383 667 383Z"
+         id="path34" />
+      <path
+         d="M666 526H753C765 526 775 535 775 547V610C775 622 765 632 753 632H666C654 632 646 622 646 610V547C646 535 654 526 666 526Z"
+         id="path35" />
+      <path
+         d="M802 526H895C907 526 916 535 916 547V610C916 622 907 632 895 632H802C790 632 782 622 782 610V547C782 535 790 526 802 526Z"
+         id="path36" />
+      <path
+         d="M667 639H754C766 639 775 648 775 660V684C775 696 766 706 754 706H667C655 706 646 696 646 684V660C646 648 655 639 667 639Z"
+         id="path37" />
+    </g>
+  </g>
+  <g
+     id="gold-ribbon-tail">
+    <path
+       fill="url(#ribbon-fold-shadow)"
+       d="M 203,663 386,505 455,574 375.11881,785.46535 150,788 c -38.99753,0.43908 -49,-34 -21,-57 z"
+       id="path39"
+       sodipodi:nodetypes="ccccscc"
+       style="fill:url(#ribbon-fold-shadow)" />
+    <path
+       fill="url(#lower-ribbon-shading)"
+       d="M203 663 386 505 655 778C682 806 671 840 644 852 635 856 627 857 617 857H439C402 857 378 843 354 819Z"
+       id="path38" />
+  </g>
+  <g
+     id="foreground-ribbon">
+    <path
+       fill="url(#ribbon-bright-sweep)"
+       d="M537 158H701C718 158 727 166 730 179 733 191 723 201 712 211L129 731C110 747 110 765 124 779 128 783 134 785 141 787 99 786 75 760 75 710V612C75 575 88 547 114 522L479 181C497 166 515 158 537 158Z"
+       id="path40" />
+  </g>
+  <g
+     id="chart-separation">
+    <path
+       fill="#ffffff"
+       d="M706 549H742C760 549 771 556 779 573L831 690 876 585C885 562 900 553 922 553H938C969 553 987 576 982 598 981 604 978 611 975 618L892 800C879 827 861 841 835 846 807 852 785 842 770 816L669 608C659 587 665 570 677 559 685 552 695 549 706 549Z"
+       id="path41" />
+  </g>
+  <g
+     id="chart-rear-sections"
+     fill="#1b5bff">
+    <path
+       d="M683 562C669 571 660 582 665 598 666 604 670 612 674 620L770 817C784 843 803 851 828 845 838 843 846 840 853 836 828 843 805 834 792 810L685 594C679 581 677 570 683 562Z"
+       id="path42" />
+  </g>
+  <g
+     id="chart-body">
+    <path
+       fill="url(#chart-shading)"
+       d="m 706,557 h 35 c 16,0 27,7 34,23 L 833,701 798.26733,809.88119 688,591 c -9,-17 -1,-34 18,-34 z"
+       id="path43"
+       sodipodi:nodetypes="ssccccs" />
+  </g>
+  <g
+     id="chart-raised-section">
+    <path
+       fill="url(#chart-raised-arm)"
+       d="M922 559H946C973 559 988 580 979 603 977 609 974 615 971 622L883 801C871 826 853 836 830 831 801 826 785 803 795 778L886 583C893 566 905 559 922 559Z"
+       id="path44" />
+  </g>
+</svg>

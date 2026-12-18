@@ -1,0 +1,427 @@
+{
+  "sections": [
+    {
+      "id": "duckdb",
+      "title": {
+        "en": "DuckDB extensions",
+        "zh-Hans": "DuckDB 扩展"
+      },
+      "projects": [
+        {
+          "name": "duckfn",
+          "logo": "/logos/duckfn.svg",
+          "href": "https://shijianjs.github.io/duckfn/",
+          "description": {
+            "en": "Write DuckDB extensions in Rust.",
+            "zh-Hans": "用 Rust 写 DuckDB 扩展。"
+          }
+        },
+        {
+          "name": "duckfn-extension-template",
+          "logo": "/logos/duckfn-extension-template.svg",
+          "href": "https://shijianjs.github.io/duckfn-extension-template/",
+          "description": {
+            "en": "Template for duckfn extensions.",
+            "zh-Hans": "duckfn 扩展的项目模板。"
+          }
+        },
+        {
+          "name": "duckfn-kuva",
+          "logo": "/logos/duckfn-kuva.svg",
+          "href": "https://shijianjs.github.io/duckfn-kuva/",
+          "description": {
+            "en": "SVG charts from SQL.",
+            "zh-Hans": "一条 SQL 出一张 SVG 图。"
+          }
+        },
+        {
+          "name": "duckfn-palette",
+          "logo": "/logos/duckfn-palette.svg",
+          "href": "https://shijianjs.github.io/duckfn-palette/",
+          "description": {
+            "en": "160 color functions for SQL.",
+            "zh-Hans": "160 个颜色函数。"
+          }
+        },
+        {
+          "name": "duckfn-statrs",
+          "logo": "/logos/duckfn-statrs.svg",
+          "href": "https://shijianjs.github.io/duckfn-statrs/",
+          "description": {
+            "en": "statrs statistics, in SQL.",
+            "zh-Hans": "把 statrs 统计搬进 SQL。"
+          }
+        },
+        {
+          "name": "duckfn-quantstats",
+          "logo": "/logos/duckfn-quantstats.svg",
+          "href": "https://shijianjs.github.io/duckfn-quantstats/",
+          "description": {
+            "en": "Backtest metrics in SQL.",
+            "zh-Hans": "SQL 里算回测指标。"
+          }
+        },
+        {
+          "name": "duckfn-open",
+          "logo": "/logos/duckfn-open.svg",
+          "href": "https://shijianjs.github.io/duckfn-open/",
+          "description": {
+            "en": "Open paths and URLs from SQL.",
+            "zh-Hans": "在 SQL 里打开路径和 URL。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ktjs",
+      "title": {
+        "en": "Kotlin/JS wrappers",
+        "zh-Hans": "Kotlin/JS 封装"
+      },
+      "projects": [
+        {
+          "name": "ktjs-vaadin",
+          "logo": "/logos/ktjs-vaadin.svg",
+          "href": "https://shijianjs.github.io/ktjs-vaadin/",
+          "description": {
+            "en": "Vaadin web components in Kotlin.",
+            "zh-Hans": "Vaadin 组件的 Kotlin 封装。"
+          }
+        },
+        {
+          "name": "ktjs-echarts",
+          "logo": "/logos/ktjs-echarts.svg",
+          "href": "https://github.com/shijianjs/ktjs-echarts",
+          "description": {
+            "en": "echarts wrappers for Kotlin/JS.",
+            "zh-Hans": "echarts 的 Kotlin 封装。"
+          }
+        },
+        {
+          "name": "ktjs-iconify",
+          "logo": "/logos/ktjs-iconify.svg",
+          "href": "https://shijianjs.github.io/ktjs-iconify/",
+          "description": {
+            "en": "Iconify packages in Kotlin/JS.",
+            "zh-Hans": "Iconify 的 Kotlin 封装。"
+          }
+        },
+        {
+          "name": "ktjs-aggrid",
+          "logo": "/logos/ktjs-aggrid.svg",
+          "href": "https://shijianjs.github.io/ktjs-aggrid/",
+          "description": {
+            "en": "AG Grid Community in Kotlin/JS.",
+            "zh-Hans": "AG Grid 的 Kotlin 封装。"
+          }
+        },
+        {
+          "name": "ktjs-anime",
+          "logo": "/logos/ktjs-anime.svg",
+          "href": "https://shijianjs.github.io/ktjs-anime/",
+          "description": {
+            "en": "anime.js animations in Kotlin.",
+            "zh-Hans": "anime.js 动画的封装。"
+          }
+        },
+        {
+          "name": "ktjs-anser",
+          "logo": "/logos/ktjs-anser.svg",
+          "href": "https://shijianjs.github.io/ktjs-anser/",
+          "description": {
+            "en": "ANSI to HTML, in Kotlin/JS.",
+            "zh-Hans": "ANSI 转 HTML 的封装。"
+          }
+        },
+        {
+          "name": "ktjs-bpmn",
+          "logo": "/logos/ktjs-bpmn.svg",
+          "href": "https://shijianjs.github.io/ktjs-bpmn/",
+          "description": {
+            "en": "bpmn-js viewer and modeler.",
+            "zh-Hans": "bpmn-js 的 Kotlin 绑定。"
+          }
+        },
+        {
+          "name": "ktjs-dockview",
+          "logo": "/logos/ktjs-dockview.svg",
+          "href": "https://shijianjs.github.io/ktjs-dockview/",
+          "description": {
+            "en": "Dockview panels in Kotlin/JS.",
+            "zh-Hans": "Dockview 面板的封装。"
+          }
+        },
+        {
+          "name": "ktjs-fullcalendar",
+          "logo": "/logos/ktjs-fullcalendar.svg",
+          "href": "https://shijianjs.github.io/ktjs-fullcalendar/",
+          "description": {
+            "en": "FullCalendar 7 in Kotlin/JS.",
+            "zh-Hans": "FullCalendar 的封装。"
+          }
+        },
+        {
+          "name": "ktjs-gridstack",
+          "logo": "/logos/ktjs-gridstack.svg",
+          "href": "https://shijianjs.github.io/ktjs-gridstack/",
+          "description": {
+            "en": "GridStack dashboard layouts.",
+            "zh-Hans": "GridStack 布局的封装。"
+          }
+        },
+        {
+          "name": "ktjs-gsap",
+          "logo": "/logos/ktjs-gsap.svg",
+          "href": "https://shijianjs.github.io/ktjs-gsap/",
+          "description": {
+            "en": "GSAP core and free plugins.",
+            "zh-Hans": "GSAP 动画的封装。"
+          }
+        },
+        {
+          "name": "ktjs-logic-flow",
+          "logo": "/logos/ktjs-logic-flow.svg",
+          "href": "https://shijianjs.github.io/ktjs-logic-flow/",
+          "description": {
+            "en": "LogicFlow flow chart editor.",
+            "zh-Hans": "LogicFlow 流程图的绑定。"
+          }
+        },
+        {
+          "name": "ktjs-mermaid",
+          "logo": "/logos/ktjs-mermaid.svg",
+          "href": "https://shijianjs.github.io/ktjs-mermaid/",
+          "description": {
+            "en": "mermaid diagrams in Kotlin/JS.",
+            "zh-Hans": "mermaid 图表的封装。"
+          }
+        },
+        {
+          "name": "ktjs-monaco-editor",
+          "logo": "/logos/ktjs-monaco-editor.svg",
+          "href": "https://shijianjs.github.io/ktjs-monaco-editor/",
+          "description": {
+            "en": "monaco-editor in Kotlin/JS.",
+            "zh-Hans": "monaco 编辑器的封装。"
+          }
+        },
+        {
+          "name": "ktjs-photoswipe",
+          "logo": "/logos/ktjs-photoswipe.svg",
+          "href": "https://shijianjs.github.io/ktjs-photoswipe/",
+          "description": {
+            "en": "PhotoSwipe 5 image galleries.",
+            "zh-Hans": "PhotoSwipe 图库的封装。"
+          }
+        },
+        {
+          "name": "ktjs-sortable",
+          "logo": "/logos/ktjs-sortable.svg",
+          "href": "https://shijianjs.github.io/ktjs-sortable/",
+          "description": {
+            "en": "SortableJS drag and drop.",
+            "zh-Hans": "SortableJS 拖拽的封装。"
+          }
+        },
+        {
+          "name": "ktjs-tiptap",
+          "logo": "/logos/ktjs-tiptap.svg",
+          "href": "https://shijianjs.github.io/ktjs-tiptap/",
+          "description": {
+            "en": "Tiptap rich text editor.",
+            "zh-Hans": "Tiptap 富文本的封装。"
+          }
+        },
+        {
+          "name": "ktjs-vtable",
+          "logo": "/logos/ktjs-vtable.svg",
+          "href": "https://shijianjs.github.io/ktjs-vtable/",
+          "description": {
+            "en": "VTable grids in Kotlin/JS.",
+            "zh-Hans": "VTable 表格的封装。"
+          }
+        },
+        {
+          "name": "ktjs-xterm",
+          "logo": "/logos/ktjs-xterm.svg",
+          "href": "https://shijianjs.github.io/ktjs-xterm/",
+          "description": {
+            "en": "xterm.js terminals in Kotlin/JS.",
+            "zh-Hans": "xterm.js 终端的封装。"
+          }
+        },
+        {
+          "name": "ktjs-oop-react",
+          "logo": "/logos/ktjs-oop-react.svg",
+          "href": "https://github.com/shijianjs/ktjs-oop-react",
+          "description": {
+            "en": "oop-react's model for Kotlin/JS.",
+            "zh-Hans": "oop-react 的 Kotlin 版。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ktjs-kits",
+      "title": {
+        "en": "Kotlin/JS toolkits",
+        "zh-Hans": "Kotlin/JS 工具链"
+      },
+      "projects": [
+        {
+          "name": "ktjs-dom-kit",
+          "logo": "/logos/ktjs-dom-kit.svg",
+          "href": "https://shijianjs.github.io/ktjs-dom-kit/",
+          "description": {
+            "en": "Helpers for Web Components.",
+            "zh-Hans": "手写 Web Components 的工具。"
+          }
+        },
+        {
+          "name": "ktjs-docusaurus",
+          "logo": "/logos/ktjs-docusaurus.svg",
+          "href": "https://shijianjs.github.io/ktjs-docusaurus/",
+          "description": {
+            "en": "Docusaurus in Kotlin/JS.",
+            "zh-Hans": "用 Kotlin/JS 写文档站。"
+          }
+        },
+        {
+          "name": "ktjs-wrapper-template",
+          "logo": "/logos/ktjs-wrapper-template.svg",
+          "href": "https://shijianjs.github.io/ktjs-wrapper-template/",
+          "description": {
+            "en": "Scaffold for a JS wrapper.",
+            "zh-Hans": "Kotlin/JS 封装的脚手架。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kmp",
+      "title": {
+        "en": "Kotlin Multiplatform",
+        "zh-Hans": "Kotlin Multiplatform"
+      },
+      "projects": [
+        {
+          "name": "kmp-duckdb",
+          "logo": "/logos/kmp-duckdb.svg",
+          "href": "https://shijianjs.github.io/kmp-duckdb/",
+          "description": {
+            "en": "DuckDB and Arrow for Kotlin.",
+            "zh-Hans": "Kotlin 里的 DuckDB 与 Arrow。"
+          }
+        },
+        {
+          "name": "kmp-hutool",
+          "logo": "/logos/kmp-hutool.svg",
+          "href": "https://shijianjs.github.io/kmp-hutool/",
+          "description": {
+            "en": "Hutool utilities for KMP.",
+            "zh-Hans": "Hutool 工具的 KMP 版。"
+          }
+        },
+        {
+          "name": "kmp-reflect",
+          "logo": "/logos/kmp-reflect.svg",
+          "href": "https://shijianjs.github.io/kmp-reflect/",
+          "description": {
+            "en": "Reflection for KMP, via KSP.",
+            "zh-Hans": "KMP 的编译期反射。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "siyuan",
+      "title": {
+        "en": "SiYuan plugins",
+        "zh-Hans": "思源笔记插件"
+      },
+      "projects": [
+        {
+          "name": "siyuan-plugin-markmap-view",
+          "logo": "/logos/siyuan-plugin-markmap-view.png",
+          "href": "https://github.com/shijianjs/siyuan-plugin-markmap-view",
+          "description": {
+            "en": "Notes as a markmap mind map.",
+            "zh-Hans": "笔记转成思维导图。"
+          }
+        },
+        {
+          "name": "siyuan-plugin-iconify-emoji",
+          "logo": "/logos/siyuan-plugin-iconify-emoji.png",
+          "href": "https://github.com/shijianjs/siyuan-plugin-iconify-emoji",
+          "description": {
+            "en": "Iconify in the emoji picker.",
+            "zh-Hans": "emoji 面板里用 Iconify。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "title": {
+        "en": "Apps and tools",
+        "zh-Hans": "应用与工具"
+      },
+      "projects": [
+        {
+          "name": "oop-react",
+          "logo": "/logos/oop-react.png",
+          "href": "https://shijianjs.github.io/oop-react/",
+          "description": {
+            "en": "React without hooks.",
+            "zh-Hans": "不用 hooks 的 React。"
+          }
+        },
+        {
+          "name": "antdv-next-wc",
+          "logo": "/logos/antdv-next-wc.svg",
+          "href": "https://github.com/shijianjs/antdv-next-wc",
+          "description": {
+            "en": "Ant Design Vue as elements.",
+            "zh-Hans": "Ant Design Vue 的 Web 组件。"
+          }
+        },
+        {
+          "name": "keepass-github-secrets",
+          "logo": "/logos/keepass-github-secrets.svg",
+          "href": "https://github.com/shijianjs/keepass-github-secrets",
+          "description": {
+            "en": "KeePass fields to GitHub.",
+            "zh-Hans": "把 KeePass 字段推到 GitHub。"
+          }
+        },
+        {
+          "name": "maven-central-publishing",
+          "logo": "/logos/maven-central-publishing.svg",
+          "href": "https://github.com/shijianjs/maven-central-publishing",
+          "description": {
+            "en": "One Maven Central bundle.",
+            "zh-Hans": "合并成一次 Maven 发布。"
+          }
+        },
+        {
+          "name": "dev-agent-skills",
+          "logo": "/logos/dev-agent-skills.svg",
+          "href": "https://github.com/shijianjs/dev-agent-skills",
+          "description": {
+            "en": "Agent Skills, installed via npx.",
+            "zh-Hans": "自用的 Agent Skills。"
+          }
+        },
+        {
+          "name": "userscripts",
+          "logo": "/logos/userscripts.svg",
+          "href": "https://github.com/shijianjs/userscripts",
+          "description": {
+            "en": "Tampermonkey scripts and styles.",
+            "zh-Hans": "油猴脚本和 Stylus 样式。"
+          }
+        }
+      ]
+    }
+  ]
+}

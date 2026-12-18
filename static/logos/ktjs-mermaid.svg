@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg64"
+   sodipodi:docname="ktjs-mermaid-logo.png_00001_-20261209-145900.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview64"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.7890625"
+     inkscape:cx="511.36634"
+     inkscape:cy="512"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg64" />
+  <defs
+     id="defs34">
+    <linearGradient
+       id="folder-back"
+       x1="102"
+       y1="427"
+       x2="918"
+       y2="427"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#00cbea"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#1765ff"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="folder-front"
+       x1="137"
+       y1="720"
+       x2="654"
+       y2="389"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#2924c8"
+         id="stop3" />
+      <stop
+         offset="0.2"
+         stop-color="#164bee"
+         id="stop4" />
+      <stop
+         offset="0.5"
+         stop-color="#009fff"
+         id="stop5" />
+      <stop
+         offset="0.8"
+         stop-color="#00c9ed"
+         id="stop6" />
+      <stop
+         offset="1"
+         stop-color="#04dbea"
+         id="stop7" />
+    </linearGradient>
+    <linearGradient
+       id="document-fill"
+       x1="561"
+       y1="592"
+       x2="905"
+       y2="592"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#eceaec"
+         id="stop8" />
+      <stop
+         offset="1"
+         stop-color="#eceaec"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
+       id="diagonal-edge"
+       x1="128"
+       y1="730"
+       x2="632"
+       y2="174"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#d34feb"
+         id="stop10" />
+      <stop
+         offset="0.3"
+         stop-color="#f357c3"
+         id="stop11" />
+      <stop
+         offset="0.6"
+         stop-color="#ff5d9e"
+         id="stop12" />
+      <stop
+         offset="0.9"
+         stop-color="#ffc400"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#ffc400"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="diagonal-face"
+       x1="230"
+       y1="698"
+       x2="466"
+       y2="375"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#8d46e7"
+         id="stop15" />
+      <stop
+         offset="0.4"
+         stop-color="#ec50c3"
+         id="stop16" />
+      <stop
+         offset="0.7"
+         stop-color="#ff5e9b"
+         id="stop17" />
+      <stop
+         offset="1"
+         stop-color="#ffc400"
+         id="stop18" />
+    </linearGradient>
+    <linearGradient
+       id="diagonal-rim"
+       x1="373"
+       y1="830"
+       x2="596"
+       y2="745"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#00d2e8"
+         id="stop19" />
+      <stop
+         offset="1"
+         stop-color="#00dbe9"
+         id="stop20" />
+    </linearGradient>
+    <linearGradient
+       id="rising-waves"
+       x1="704"
+       y1="626"
+       x2="704"
+       y2="903"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#00d2e8"
+         id="stop21" />
+      <stop
+         offset="0.3"
+         stop-color="#00a5f4"
+         id="stop22" />
+      <stop
+         offset="0.5"
+         stop-color="#2e7cfa"
+         id="stop23" />
+      <stop
+         offset="0.8"
+         stop-color="#1b7cff"
+         id="stop24" />
+      <stop
+         offset="1"
+         stop-color="#1b3cff"
+         id="stop25" />
+    </linearGradient>
+    <linearGradient
+       id="flow-shading"
+       x1="425"
+       y1="809"
+       x2="925"
+       y2="809"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#00cce8"
+         id="stop26" />
+      <stop
+         offset="0.18"
+         stop-color="#009ffc"
+         id="stop27" />
+      <stop
+         offset="0.5"
+         stop-color="#00b4f4"
+         id="stop28" />
+      <stop
+         offset="0.83"
+         stop-color="#00c2ed"
+         id="stop29" />
+      <stop
+         offset="1"
+         stop-color="#00cde9"
+         id="stop30" />
+    </linearGradient>
+    <linearGradient
+       id="flow-crest"
+       x1="427"
+       y1="778"
+       x2="620"
+       y2="852"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#f0f0f0"
+         id="stop31" />
+      <stop
+         offset="0.4"
+         stop-color="#d5edf5"
+         id="stop32" />
+      <stop
+         offset="0.8"
+         stop-color="#9ce0f8"
+         id="stop33" />
+      <stop
+         offset="1"
+         stop-color="#1c9cf8"
+         id="stop34" />
+    </linearGradient>
+  </defs>
+  <g
+     id="g34">
+    <path
+       fill="url(#folder-back)"
+       d="M102 533V260C102 187 175 115 263 115 327 113 371 142 377 190H855C895 189 916 213 917 252L918 601C918 655 875 796 790 796H204C139 796 102 752 102 673Z"
+       id="path34" />
+  </g>
+  <g
+     id="document">
+    <path
+       fill="url(#document-fill)"
+       d="M589 274H859C888 274 905 291 905 318V605C905 634 882 656 853 656H588C557 656 536 634 536 605V321C536 292 558 274 589 274Z"
+       id="path35" />
+  </g>
+  <g
+     id="folder-openings">
+    <circle
+       cx="740"
+       cy="234"
+       r="21"
+       fill="#ff5b5e"
+       id="circle35" />
+    <circle
+       cx="797"
+       cy="234"
+       r="21"
+       fill="#ffca0b"
+       id="circle36" />
+    <circle
+       cx="853"
+       cy="234"
+       r="21"
+       fill="#48c879"
+       id="circle37" />
+  </g>
+  <g
+     id="diagonal-cards-shadow">
+    <path
+       fill="#1e3ac5"
+       d="M 193,655 335,796 H 205 C 151,796 117.32673,758.59406 118.32673,726.59406 118.32673,700.59406 152,691 193,655 Z"
+       id="path37"
+       sodipodi:nodetypes="ccscc" />
+  </g>
+  <g
+     id="diagonal-cards">
+    <path
+       fill="url(#diagonal-face)"
+       d="m 503,141 c 19,-17 37,-23 58,-23 h 91 c 22,0 38,14 41,33 4,20 -7,36 -24,53 L 381,483 193,655 154,688 c -23,20 -29,42 -19,67 10,27 33,40 69,41 -47,0 -74,-17 -87,-40 C 101,730 88.792079,710.60396 88.792079,677.60396 L 89,606 c -1,-35 -3,-61 16,-82 L 477,161 Z"
+       id="path39"
+       sodipodi:nodetypes="cssccccccccccccc" />
+  </g>
+  <g
+     id="diagonal-card-accent">
+    <path
+       fill="url(#diagonal-rim)"
+       d="M381 483 583 699C608 727 622 757 620 786 620 809 609 826 589 839 566 820 544 799 515 789 487 780 462 787 445 806 432 821 436 843 460 850H426C387 850 363 832 335 796L193 655Z"
+       id="path40" />
+  </g>
+  <g
+     id="flowing-ribbon">
+    <path
+       fill="url(#rising-waves)"
+       d="M940 548C961 578 969 614 963 650 957 705 927 742 880 755 859 761 851 770 842 787 859 774 877 767 896 773 917 779 930 795 926 811 922 831 902 840 883 834 871 830 863 828 855 833 868 835 877 846 876 857 876 867 867 874 858 874 846 874 843 863 838 856 831 845 819 848 808 853 769 876 738 893 698 898 643 906 601 896 565 874 550 865 534 858 524 864 517 868 518 878 512 886 504 895 490 897 480 888 468 880 468 867 479 850H461C442 850 430 843 426 828 420 808 432 786 451 776 475 762 501 764 525 775 552 787 565 804 589 827 615 851 648 864 682 862 747 860 798 817 812 754 793 733 790 705 801 680 812 651 833 642 861 630 899 613 926 585 940 548Z"
+       id="path41" />
+  </g>
+  <g
+     id="flowing-ribbon-crest">
+    <path
+       fill="url(#flow-shading)"
+       d="M940 548C961 578 969 614 963 650 957 705 927 742 880 755 859 761 851 770 842 787 829 814 812 837 788 854 757 877 722 890 687 890 643 892 613 880 583 857 558 838 539 817 513 808 491 800 472 802 465 814 462 819 463 827 455 832 446 839 433 834 429 825 419 806 431 786 451 776 475 762 501 764 525 775 552 787 565 804 589 827 615 851 648 864 682 862 747 860 798 817 812 754 793 733 790 705 801 680 812 651 833 642 861 630 899 613 926 585 940 548Z"
+       id="path42" />
+  </g>
+  <g
+     id="ribbon-fold">
+    <path
+       fill="url(#flow-crest)"
+       d="M429 825C422 812 427 798 437 788 455 770 479 763 503 767 535 772 557 788 578 811 600 834 614 847 639 855 615 851 596 840 581 827 558 807 537 788 510 782 486 776 464 781 449 794 438 804 433 816 438 831 434 830 431 828 429 825Z"
+       opacity="0.7"
+       id="path43" />
+  </g>
+  <g
+     id="diagram-flow">
+    <path
+       fill="#087dff"
+       d="M718 355H728V368C733 367 737 370 735 374L726 385H720L711 374C708 370 711 367 716 368H718Z"
+       id="path44" />
+    <path
+       fill="#087dff"
+       d="M715 441H728V461H715Z"
+       id="path45" />
+    <path
+       fill="#087dff"
+       d="M616 526V515C616 503 623 494 635 494H681V505H636C629 505 624 509 624 516V526Z"
+       id="path46" />
+    <path
+       fill="#087dff"
+       d="M759 494H804C817 494 825 503 825 515V526H815V516C815 509 811 505 804 505H759Z"
+       id="path47" />
+    <path
+       fill="#087dff"
+       d="M611 608H623V620C623 627 627 631 634 631H705C713 631 719 634 722 640 725 634 731 631 739 631H804C811 631 815 627 815 620V608H825V621C825 634 817 642 805 642H739C732 642 727 645 725 651 723 655 719 655 717 651 715 645 711 642 705 642H634C620 642 611 634 611 621Z"
+       id="path48" />
+    <path
+       fill="#087dff"
+       d="M716 547H728V565H716Z"
+       id="path49" />
+    <path
+       fill="#087dff"
+       d="M716 644H728V657C733 655 736 658 734 662L726 674H720L711 662C708 658 711 655 716 657Z"
+       id="path50" />
+  </g>
+  <g
+     id="diagram-connectors">
+    <path
+       fill="#0079ff"
+       d="M612 526V515C612 501 621 493 635 493H680V505H635C627 505 623 509 623 516V526Z"
+       id="path51" />
+    <path
+       fill="#0079ff"
+       d="M759 493H804C818 493 825 502 825 515V526H815V516C815 509 811 505 804 505H759Z"
+       id="path52" />
+    <path
+       fill="#0079ff"
+       d="M611 608H623V620C623 627 627 631 635 631H705C714 631 720 635 722 642 725 635 731 631 740 631H804C811 631 815 627 815 620V608H825V621C825 634 817 642 804 642H740C732 642 727 645 725 651 723 655 719 655 717 651 715 645 711 642 705 642H635C620 642 611 634 611 621Z"
+       id="path53" />
+  </g>
+  <g
+     id="diagram-upper-cards"
+     fill="#0d70eb">
+    <path
+       d="M673 384H775C788 384 797 393 797 406V424C797 437 789 445 775 445H673C660 445 652 437 652 424V406C652 393 660 384 673 384Z"
+       id="path54" />
+    <path
+       d="M572 545H660C674 545 683 553 683 566V588C683 602 675 611 661 611H572C558 611 549 602 549 588V566C549 553 558 545 572 545Z"
+       id="path55" />
+    <path
+       d="M778 545H860C874 545 882 553 882 566V589C882 603 874 611 860 611H778C764 611 756 603 756 589V566C756 553 764 545 778 545Z"
+       id="path56" />
+  </g>
+  <g
+     id="diagram-flow-nodes">
+    <path
+       fill="#0d70eb"
+       d="M757 327C757 346 742 361 723 361 704 361 688 346 688 327 688 308 704 292 723 292 742 292 757 308 757 327Z"
+       id="path57" />
+    <path
+       fill="#0d70eb"
+       d="M722 453C727 453 731 456 735 460L762 487C769 494 769 502 762 509L735 537C727 545 718 550 709 541L679 511C672 504 672 496 679 489L708 460C712 456 717 453 722 453Z"
+       id="path58" />
+    <path
+       fill="#0d70eb"
+       d="M755 698C755 717 740 732 721 732 702 732 688 717 688 698 688 679 702 663 721 663 740 663 755 679 755 698Z"
+       id="path59" />
+    <path
+       fill="#1ac5e9"
+       d="M782 737C782 743 777 749 771 749 765 749 761 743 761 737 761 731 765 726 771 726 777 726 782 731 782 737Z"
+       id="path60" />
+  </g>
+  <g
+     id="diagram-visible-links"
+     fill="#087aff">
+    <path
+       d="M605 525H629C634 525 634 529 631 532L621 543C618 547 614 546 612 542L604 532C601 529 602 525 605 525Z"
+       id="path61" />
+    <path
+       d="M809 525H830C834 525 835 529 832 532L824 542C821 546 817 546 814 542L807 532C804 529 805 525 809 525Z"
+       id="path62" />
+    <path
+       d="M712 369H733C737 369 737 372 734 375L727 383C724 386 721 386 718 383L711 375C708 372 709 369 712 369Z"
+       id="path63" />
+    <path
+       d="M711 656H733C737 656 737 659 734 662L727 670C724 673 720 673 717 670L709 662C706 659 707 656 711 656Z"
+       id="path64" />
+  </g>
+</svg>

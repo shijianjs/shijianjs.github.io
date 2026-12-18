@@ -1,0 +1,46 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* Shared building blocks from duckfn-docs-kit: the `--duckfn-*` brand tokens
+   (cards, shadows, tints) and the TOC-toggle styles. The `dfk-*` and `sj-*`
+   components carry their own styles inside their shadow roots, so they need
+   nothing here — only the custom properties cross the boundary. */
+@import 'duckfn-docs-kit/src/kit.css';
+/* The landing page's shell override; scoped to `html.dfk-home`. */
+@import './home.css';
+
+/* Brand colours — the same blue family as the duckfn docs sites, so a reader
+   hopping between them sees one family. Contrast checked against both palettes:
+     #14459b on white  8.9:1
+     #4d8fe8 on #1b1b1d 5.2:1 */
+:root {
+  --ifm-color-primary: #14459b;
+  --ifm-color-primary-dark: #123d8a;
+  --ifm-color-primary-darker: #113a83;
+  --ifm-color-primary-darkest: #0e306c;
+  --ifm-color-primary-light: #164caa;
+  --ifm-color-primary-lighter: #174fb2;
+  --ifm-color-primary-lightest: #1a5aca;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* The chip behind every project logo: kept light in both colour modes so a
+     logo drawn with white parts does not vanish on the dark card. */
+  --sj-tile-bg: #ffffff;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #4d8fe8;
+  --ifm-color-primary-dark: #457fcf;
+  --ifm-color-primary-darker: #4179c5;
+  --ifm-color-primary-darkest: #3664a2;
+  --ifm-color-primary-light: #559dff;
+  --ifm-color-primary-lighter: #59a5ff;
+  --ifm-color-primary-lightest: #64baff;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  --sj-tile-bg: #eef2f6;
+}

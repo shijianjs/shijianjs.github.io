@@ -1,0 +1,18 @@
+{
+  "title": {
+    "message": "shijianjs",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "shijianjs logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Links": {
+    "message": "链接",
+    "description": "Navbar item with label Links"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

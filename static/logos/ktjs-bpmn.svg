@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg28"
+   sodipodi:docname="ktjs-bpmn-logo.png_00001_-20261209-145524.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview28"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.7890625"
+     inkscape:cx="511.36634"
+     inkscape:cy="512"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg28" />
+  <defs
+     id="defs10">
+    <linearGradient
+       id="folder-shading"
+       x1="0"
+       y1="247"
+       x2="0"
+       y2="708"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0878ff"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#a43feb"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="rear-ribbon-shading"
+       x1="102"
+       y1="397"
+       x2="341"
+       y2="397"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#00c8ed"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#007bff"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="lower-ribbon-shading"
+       x1="191"
+       y1="696"
+       x2="620"
+       y2="696"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0036c8"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#00d7e9"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="crossing-ribbon-shading"
+       x1="89"
+       y1="666"
+       x2="657"
+       y2="250"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#c66bea"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#ffc000"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="chart-shading"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         offset="0"
+         stop-color="#a5ddf2"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#3db9f2"
+         id="stop10" />
+    </linearGradient>
+  </defs>
+  <g
+     id="folder">
+    <path
+       fill="url(#folder-shading)"
+       d="M103 535V308C103 236 153 186 225 186H256C300 186 335 212 341 247H862C905 247 938 279 938 324V625C938 672 907 705 863 705H201C141 705 103 665 103 608Z"
+       id="path10" />
+  </g>
+  <g
+     id="folder-tab-indicators">
+    <path
+       fill="#f63242"
+       d="M806 295C806 307 797 316 786 316 775 316 767 307 767 295 767 285 775 275 786 275 797 275 806 285 806 295Z"
+       id="path11" />
+    <path
+       fill="#ffb800"
+       d="M855 295C855 307 846 316 835 316 825 316 817 307 817 295 817 285 825 275 835 275 846 275 855 285 855 295Z"
+       id="path12" />
+    <path
+       fill="#5bb65b"
+       d="M904 295C904 307 895 316 884 316 874 316 866 307 866 295 866 285 874 276 884 276 895 276 904 285 904 295Z"
+       id="path13" />
+  </g>
+  <g
+     id="diagram-panel">
+    <path
+       fill="#e9e9f5"
+       d="m 422,337 h 445 c 36,0 63,27 63,63 v 221 c 0,40 -28,68 -65,68 H 423 c -38,0 -65,-28 -65,-67 V 400 c 0,-36 26,-63 64,-63 z"
+       id="path14"
+       sodipodi:nodetypes="sssssssss" />
+  </g>
+  <g
+     id="diagram-connectors"
+     fill="#0878ff">
+    <path
+       d="M520 435H568L552 428C549 426 548 424 550 422 551 419 554 419 557 421L578 440 557 458C554 460 551 460 550 457 548 455 549 452 551 450L561 442H520Z"
+       id="path15" />
+    <path
+       d="M693 435H728L718 428C715 426 715 423 717 421 719 419 722 421 724 423L739 437C741 439 741 443 738 445L724 458C722 460 719 460 717 458 715 456 715 453 717 451L725 442H693Z"
+       id="path16" />
+    <path
+       d="M786 494H795V532L799 526C802 523 805 523 807 525 809 527 808 531 806 533L792 550C790 552 787 552 785 550L773 535C771 532 772 529 774 527 776 525 779 525 781 527L786 532Z"
+       id="path17" />
+    <path
+       d="M817 591H839L831 585C829 583 829 580 831 578 833 576 836 577 838 579L850 591C852 593 852 597 850 599L838 612C836 614 833 614 831 612 829 610 829 607 831 605L837 599H817Z"
+       id="path18" />
+    <path
+       d="M711 591H654C645 591 640 586 640 577V514L645 520C647 522 650 522 652 520 654 518 653 515 651 513L637 497C635 494 632 494 630 497L617 513C615 516 615 519 618 521 620 523 623 522 625 520L629 515V577C629 591 638 600 654 600H711Z"
+       id="path19" />
+  </g>
+  <g
+     id="chart-nodes">
+    <path
+       fill="#36ad50"
+       d="M525 441C525 463 508 480 488 480 467 480 450 463 450 441 450 419 467 400 488 400 508 400 525 419 525 441Z"
+       id="path20" />
+    <path
+       fill="url(#chart-shading)"
+       stroke="#0085f5"
+       d="M595 402H673C685 402 693 411 693 423V461C693 473 685 482 673 482H595C583 482 576 473 576 461V423C576 411 583 402 595 402Z"
+       stroke-width="7"
+       id="path21" />
+    <path
+       fill="#ffb900"
+       d="M784 391C786 387 790 387 793 390L837 435C841 439 841 443 837 447L794 495C791 498 787 498 784 495L740 448C736 444 736 440 740 436Z"
+       id="path22" />
+    <path
+       fill="url(#chart-shading)"
+       stroke="#0085f5"
+       d="M732 558H794C806 558 814 567 814 579V616C814 628 806 637 794 637H732C720 637 712 628 712 616V579C712 567 720 558 732 558Z"
+       stroke-width="7"
+       id="path23" />
+    <path
+       fill="#ff3239"
+       d="M926 596C926 617 909 635 889 635 868 635 852 617 852 596 852 574 868 557 889 557 909 557 926 574 926 596Z"
+       id="path24" />
+  </g>
+  <g
+     id="sweeping-ribbon">
+    <path
+       fill="url(#rear-ribbon-shading)"
+       d="M103 535V308C103 236 153 186 225 186H256C301 186 341 218 341 263V302L191 656 334 794H200C135 794 81 743 81 678V606C81 579 88 554 103 535Z"
+       id="path25" />
+    <path
+       fill="url(#lower-ribbon-shading)"
+       d="M191 656 361 498 631 758C644 771 650 785 649 800 647 827 624 846 594 846H426C393 846 369 833 346 809Z"
+       id="path26" />
+  </g>
+  <g
+     id="ribbon-overlap-shadow">
+    <path
+       fill="#292c9e"
+       d="M191 656 331 794H200C179 794 161 789 148 777 133 764 126 749 127 734 128 718 138 704 152 692Z"
+       id="path27" />
+  </g>
+  <g
+     id="crossing-ribbon">
+    <path
+       fill="url(#crossing-ribbon-shading)"
+       d="M81 606C81 579 88 554 104 535L453 195C471 179 489 173 513 173H609C632 173 648 181 655 197 661 212 656 226 642 240L152 692C138 705 127 719 127 734 127 753 137 770 153 781 163 788 177 792 191 794 128 792 81 743 81 678Z"
+       id="path28" />
+  </g>
+</svg>

@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg51"
+   sodipodi:docname="ktjs-vtable-logo.png_00001_-20261209-150004.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview51"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.7890625"
+     inkscape:cx="512"
+     inkscape:cy="512"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg51" />
+  <defs
+     id="defs23">
+    <linearGradient
+       id="calendar-shading"
+       x1="512"
+       y1="224"
+       x2="512"
+       y2="782"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#1166ee"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#0041d5"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="scroll-shading"
+       x1="151"
+       y1="179"
+       x2="301"
+       y2="480"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#3ba7ed"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#0640d3"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="calendar-outline"
+       x1="512"
+       y1="224"
+       x2="512"
+       y2="782"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#d7dff5"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#bdc9eb"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="date-fill"
+       x1="0"
+       y1="335"
+       x2="0"
+       y2="435"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#3899ed"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#005cdd"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="month-fill"
+       x1="0"
+       y1="336"
+       x2="0"
+       y2="435"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#258ee8"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#005bdf"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       id="detail-fill"
+       x1="0"
+       y1="435"
+       x2="0"
+       y2="542"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#d8dff2"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#b9c7e8"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="panel-fill"
+       x1="0"
+       y1="440"
+       x2="0"
+       y2="760"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#fcfcfd"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#faf9f9"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="chart-outline"
+       x1="760"
+       y1="605"
+       x2="910"
+       y2="815"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#1b93ff"
+         id="stop15" />
+      <stop
+         offset="1"
+         stop-color="#0050ed"
+         id="stop16" />
+    </linearGradient>
+    <linearGradient
+       id="chart-fill"
+       x1="301"
+       y1="512"
+       x2="512"
+       y2="853"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0751f3"
+         id="stop17" />
+      <stop
+         offset="1"
+         stop-color="#08d8e7"
+         id="stop18" />
+    </linearGradient>
+    <linearGradient
+       id="ribbon-fill"
+       x1="116"
+       y1="704"
+       x2="621"
+       y2="208"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#8958e9"
+         id="stop19" />
+      <stop
+         offset="0.33"
+         stop-color="#c65bdd"
+         id="stop20" />
+      <stop
+         offset="0.64"
+         stop-color="#ff5bb1"
+         id="stop21" />
+      <stop
+         offset="0.8"
+         stop-color="#ff9b24"
+         id="stop22" />
+      <stop
+         offset="1"
+         stop-color="#ffd20a"
+         id="stop23" />
+    </linearGradient>
+  </defs>
+  <g
+     id="calendar-body">
+    <path
+       fill="url(#calendar-shading)"
+       d="M173 224H858C909 224 940 252 940 295V709C940 756 915 782 867 782H174C127 782 102 755 102 709V294C102 250 130 224 173 224Z"
+       id="path23" />
+  </g>
+  <g
+     id="curled-calendar-page">
+    <path
+       fill="url(#scroll-shading)"
+       d="M206 156H307C337 156 354 178 354 209V290L102 546V260C102 204 142 156 206 156Z"
+       id="path24" />
+    <path
+       fill="#0b3fc0"
+       d="M166 682 267 782H175C142 782 122 773 113 753 104 733 121 716 166 682Z"
+       id="path25" />
+  </g>
+  <g
+     id="calendar-column-outlines"
+     fill="url(#calendar-outline)">
+    <path
+       fill-rule="evenodd"
+       d="M440 335H588C597 335 601 340 601 349V424C601 433 597 437 588 437H440C431 437 427 432 427 424V349C427 340 431 335 440 335ZM459 370C455 370 452 373 452 377V390C452 394 455 397 459 397H556C562 397 568 391 568 384 568 376 562 370 556 370Z"
+       id="path26" />
+    <path
+       d="M614 335H752C760 335 765 340 765 348V424C765 433 760 437 752 437H614C606 437 602 433 602 424V348C602 340 606 335 614 335Z"
+       id="path27" />
+    <path
+       d="M780 335H919C927 335 932 340 932 348V424C932 433 927 437 919 437H780C772 437 767 432 767 424V348C767 340 772 335 780 335Z"
+       id="path28" />
+  </g>
+  <g
+     id="calendar-row-fields"
+     fill="url(#detail-fill)">
+    <path
+       d="m 436,441 h 153 c 6,0 9,3 9,9 v 82 c 0,6.66667 -3,10 -9,10 H 436 c -6,0 -9,-3.33333 -9,-10 v -82 c 0,-6 3,-9 9,-9 z"
+       id="path29"
+       sodipodi:nodetypes="sssssssss" />
+    <path
+       d="m 613,441 h 142 c 6,0 9,3 9,9 v 82 c 0,6.66667 -3,10 -9,10 H 613 c -6,0 -9,-3.33333 -9,-10 v -82 c 0,-6 3,-9 9,-9 z"
+       id="path30"
+       sodipodi:nodetypes="sssssssss" />
+    <path
+       d="m 777,441 h 143 c 6.66667,0 10,3 10,9 v 82 c 0,6.66667 -3.33333,10 -10,10 H 777 c -6,0 -9,-3.33333 -9,-10 v -82 c 0,-6 3,-9 9,-9 z"
+       id="path31"
+       sodipodi:nodetypes="sssssssss" />
+    <path
+       d="M436 544H589Q598 544 598 553V639Q598 648 589 648H436Q427 648 427 639V553Q427 544 436 544Z"
+       id="path32" />
+    <path
+       d="M613 544H755Q764 544 764 553V639Q764 648 755 648H613Q604 648 604 639V553Q604 544 613 544Z"
+       id="path33" />
+    <path
+       d="M777 544H920Q930 544 930 553V639Q930 648 920 648H777Q768 648 768 639V553Q768 544 777 544Z"
+       id="path34" />
+    <path
+       d="M436 652H589Q598 652 598 662V748Q598 757 589 757H436Q427 757 427 748V662Q427 652 436 652Z"
+       id="path35" />
+    <path
+       d="M613 652H755Q764 652 764 662V748Q764 757 755 757H613Q604 757 604 748V662Q604 652 613 652Z"
+       id="path36" />
+    <path
+       d="M777 652H920Q930 652 930 662V714C930 738 916 757 893 757H777Q768 757 768 748V662Q768 652 777 652Z"
+       id="path37" />
+  </g>
+  <g
+     id="highlighted-dates"
+     fill="url(#date-fill)">
+    <path
+       d="M472 370H555C563 370 569 376 569 384 569 392 563 398 555 398H472Z"
+       id="path38" />
+    <path
+       d="M648 369H719C727 369 734 376 734 384 734 392 727 399 719 399H648C640 399 633 392 633 384 633 376 640 369 648 369Z"
+       id="path39" />
+    <path
+       d="M813 369H885C893 369 900 376 900 384 900 392 893 399 885 399H813C805 399 798 392 798 384 798 376 805 369 813 369Z"
+       id="path40" />
+    <path
+       d="M474 478H555C563 478 570 485 570 493 570 502 563 509 555 509H474C466 509 459 502 459 493 459 485 466 478 474 478Z"
+       id="path41" />
+    <path
+       d="M474 582H555C563 582 570 589 570 597 570 605 563 612 555 612H474C466 612 459 605 459 597 459 589 466 582 474 582Z"
+       id="path42" />
+    <path
+       d="M474 689H555C563 689 570 696 570 704 570 712 563 719 555 719H474C466 719 459 712 459 704 459 696 466 689 474 689Z"
+       id="path43" />
+  </g>
+  <g
+     id="selected-calendar-day">
+    <path
+       fill="#086bea"
+       d="M611 552H756C764 552 769 557 769 565V637C769 645 764 651 756 651H611C603 651 598 645 598 637V565C598 557 603 552 611 552Z"
+       id="path44" />
+    <path
+       fill="#aed6f5"
+       d="M612 557H755C759 557 762 560 762 565V637C762 641 759 645 755 645H612C608 645 605 642 605 637V565C605 560 608 557 612 557Z"
+       id="path45" />
+  </g>
+  <g
+     id="diagonal-tail">
+    <path
+       fill="url(#chart-fill)"
+       d="m 164.66337,678.66337 169,-154.19802 L 587,781 c 10,11 16,24 14,36 -2,17 -18,33 -38,33 H 379 c -36,0 -62,-13 -88,-40 z"
+       id="path47"
+       sodipodi:nodetypes="ccccsscc" />
+  </g>
+  <g
+     id="forward-arrow">
+    <path
+       fill="url(#chart-outline)"
+       d="M733 636C725 616 739 596 759 602 764 603 769 605 775 607L902 659C920 666 928 679 922 694 919 701 912 707 905 711L889 721 920 752C934 766 932 782 921 797 910 811 893 822 879 819 869 817 860 808 853 798L839 780 833 780C829 792 822 804 811 808 797 814 785 808 779 795 775 787 773 778 769 769Z"
+       id="path48" />
+    <path
+       fill="#fafafa"
+       d="M751 632C749 625 755 620 763 623L890 675C899 679 900 684 892 689L856 712C854 713 855 715 857 718L905 763C909 767 907 773 903 778L893 788C888 793 883 795 878 790L831 737 811 775C807 783 802 783 799 775Z"
+       id="path49" />
+  </g>
+  <g
+     id="calendar-header-rim" />
+  <g
+     id="diagonal-ribbon">
+    <path
+       fill="url(#ribbon-fill)"
+       d="M102 527 464 184C493 159 517 145 548 145H666C681 145 691 151 695 162 701 177 695 189 682 203L138 712C124 724 115 734 115 745 115 757 121 766 129 772 110 762 97 744 90 723 84 707 82 692 82 674V600C82 568 87 546 102 527Z"
+       id="path51" />
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+#
+# 构建 Docusaurus 站点并发布到 GitHub Pages（用户站，挂在 https://shijianjs.github.io/ 根路径）。
+#
+# 触发面：推到 `main`，或从 Actions 页手动发起。
+#
+# Builds the Docusaurus site and publishes it to GitHub Pages. This is the
+# `shijianjs.github.io` user site, so it is served from the domain root
+# (`baseUrl: '/'`); the workflow still passes the Pages outputs through
+# `DOCS_URL` / `DOCS_BASE_URL` so the config keeps its local-development
+# fallbacks and a preview deploy elsewhere works unchanged.
+#
+# One-time setup: repository Settings -> Pages -> Build and deployment ->
+# Source: "GitHub Actions".
+#
+name: Deploy Docs
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Required by actions/deploy-pages: it exchanges the OIDC token for a Pages deployment.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never let two Pages deployments race; the later one wins.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build documentation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+
+      # Resolves the Pages origin when a custom domain is configured.
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Install dependencies
+        run: npm ci
+
+      # 类型检查会把 TS 组件、配置与翻译键的用法一起过一遍：类型不匹配、写错的属性
+      # 是 `npm run build` 不会报的一类问题。
+      #
+      # Type-checks the site's TS (components, config); catches a class of problem
+      # `npm run build` accepts silently.
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build site
+        env:
+          DOCS_URL: ${{ steps.pages.outputs.origin }}
+        run: |
+          set -euo pipefail
+          # `base_url` is "https://<host>/<path>"; Docusaurus rejects it: `url` must be a
+          # bare origin, the sub-path belongs in `baseUrl` ("" -> "/" at the domain root).
+          base_path='${{ steps.pages.outputs.base_path }}'
+          export DOCS_BASE_URL="${base_path%/}/"
+          echo "Building for DOCS_URL=$DOCS_URL DOCS_BASE_URL=$DOCS_BASE_URL"
+          npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: build
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    # Only the default branch may deploy; a manual run from another ref stops after the build.
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg47"
+   sodipodi:docname="ktjs-fullcalendar-logo.png_00001_.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview47"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.7890625"
+     inkscape:cx="511.36634"
+     inkscape:cy="512"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="1913"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg47" />
+  <defs
+     id="defs20">
+    <linearGradient
+       id="calendar-body"
+       x1="367"
+       y1="526"
+       x2="957"
+       y2="526"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#168fff"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#147ff1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="calendar-binding-shading"
+       x1="461"
+       y1="160"
+       x2="530"
+       y2="215"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#8bd4f8"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#70c8f7"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       id="calendar-divider-shading"
+       x1="367"
+       y1="220"
+       x2="367"
+       y2="850"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#328bff"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#105de9"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="side-loop-shading"
+       x1="101"
+       y1="348"
+       x2="231.46535"
+       y2="470.93069"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#00cbe7"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#107cf8"
+         id="stop8" />
+    </linearGradient>
+    <linearGradient
+       id="ribbon-upper-shading"
+       x1="64"
+       y1="680"
+       x2="618"
+       y2="213"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#c66ae7"
+         id="stop9" />
+      <stop
+         offset="1"
+         stop-color="#ffc000"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       id="ribbon-lower-shading"
+       x1="168"
+       y1="691"
+       x2="666"
+       y2="831"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#123cc5"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#00d9ed"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="clock-rim-shading"
+       x1="826"
+       y1="520"
+       x2="826"
+       y2="854"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#0d7df1"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#1164f0"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="clock-minute-shading"
+       x1="826"
+       y1="466"
+       x2="826"
+       y2="676"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#b4c6df"
+         id="stop15" />
+      <stop
+         offset="1"
+         stop-color="#c3d0e2"
+         id="stop16" />
+    </linearGradient>
+    <linearGradient
+       id="clock-hand-shading"
+       x1="833"
+       y1="703"
+       x2="906"
+       y2="614"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#087bfa"
+         id="stop17" />
+      <stop
+         offset="1"
+         stop-color="#115dc6"
+         id="stop18" />
+    </linearGradient>
+    <linearGradient
+       id="clock-pivot-shading"
+       x1="807"
+       y1="692"
+       x2="850"
+       y2="692"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#ffc400"
+         id="stop19" />
+      <stop
+         offset="1"
+         stop-color="#ffb000"
+         id="stop20" />
+    </linearGradient>
+    <path
+       id="weekday-cell"
+       d="M598 351H657C667 351 674 358 674 368V425C674 435 667 442 657 442H598C588 442 582 435 582 425V368C582 358 588 351 598 351Z"
+       fill="#b5c7e1" />
+  </defs>
+  <g
+     id="g21">
+    <path
+       d="M337 219H854C913 219 957 269 957 328V712C957 766 915 809 863 809H338C280 809 235 764 235 707V323C235 265 279 219 337 219Z"
+       fill="url(#calendar-body)"
+       id="path20" />
+  </g>
+  <g
+     id="calendar-binding">
+    <path
+       d="M541 187V144C541 121 559 102 582 102 604 102 623 121 623 144V187Z"
+       fill="#48caf6"
+       id="path22" />
+    <path
+       d="M768 183V143C768 120 786 102 808 102 831 102 849 121 849 144V223C849 247 831 265 808 265 786 265 768 247 768 223Z"
+       fill="#48caf6"
+       id="path23" />
+  </g>
+  <g
+     id="calendar-page">
+    <path
+       d="M480 319H915C932 319 943 330 943 347V700C943 731 919 756 889 756H480C454 756 435 736 435 710V357C435 334 453 319 480 319Z"
+       fill="#fdfdfd"
+       id="path24" />
+  </g>
+  <g
+     id="calendar-date-grid">
+    <use
+       href="#weekday-cell"
+       id="use24" />
+    <use
+       href="#weekday-cell"
+       transform="translate(118)"
+       id="use25" />
+    <use
+       href="#weekday-cell"
+       transform="translate(236)"
+       id="use26" />
+    <use
+       href="#weekday-cell"
+       transform="translate(0 118)"
+       id="use27" />
+    <use
+       href="#weekday-cell"
+       transform="translate(118 118)"
+       id="use28" />
+    <use
+       href="#weekday-cell"
+       transform="translate(236 118)"
+       id="use29" />
+    <use
+       href="#weekday-cell"
+       transform="translate(0 236)"
+       id="use30" />
+    <use
+       href="#weekday-cell"
+       transform="translate(118 236)"
+       id="use31" />
+    <use
+       href="#weekday-cell"
+       transform="translate(236 236)"
+       id="use32" />
+    <path
+       d="m 598,739 h 123 c 10,0 17,7 17,17 v 53 H 598 c -10,0 -16,-7 -16,-17 v -36 c 0,-10 6,-17 16,-17 z"
+       fill="#b5c7e1"
+       id="path32"
+       sodipodi:nodetypes="ssscssss" />
+  </g>
+  <g
+     id="calendar-checkbox">
+    <path
+       d="M598 464H656C667 464 674 472 674 483V542C674 553 667 561 656 561H598C587 561 580 553 580 542V483C580 472 587 464 598 464Z"
+       fill="#117dfa"
+       id="path33" />
+    <path
+       d="M599 506C603 503 607 504 611 508L621 519 646 492C649 488 654 487 657 490 660 494 659 498 656 502L627 535C623 539 620 539 616 535L599 517C595 513 595 509 599 506Z"
+       fill="#fdfdfd"
+       id="path34" />
+  </g>
+  <g
+     id="calendar-verification-medallion">
+    <path
+       d="M826 520C916 520 990 594 990 686 990 777 916 854 826 854 735 854 661 778 661 686 661 594 735 520 826 520Z"
+       fill="url(#clock-rim-shading)"
+       id="path35" />
+    <path
+       d="M826 560C892 560 947 617 947 688 947 759 892 814 826 814 759 814 705 759 705 688 705 617 759 560 826 560Z"
+       fill="#fdfdfd"
+       id="path36" />
+  </g>
+  <g
+     id="clock-hour-markers"
+     fill="#117df8">
+    <path
+       d="M826 574C831 574 835 578 835 582V599C835 604 831 608 826 608 822 608 819 604 819 599V582C819 578 822 574 826 574Z"
+       id="path37" />
+    <path
+       d="M729 683H746C751 683 755 686 755 691 755 695 751 699 746 699H729C724 699 721 695 721 691 721 686 724 683 729 683Z"
+       id="path38" />
+    <path
+       d="M913 683H929C934 683 937 686 937 691 937 695 934 699 929 699H913C908 699 904 695 904 691 904 686 908 683 913 683Z"
+       id="path39" />
+    <path
+       d="M826 771C831 771 835 775 835 779V795C835 800 831 804 826 804 822 804 819 800 819 795V779C819 775 822 771 826 771Z"
+       id="path40" />
+  </g>
+  <g
+     id="clock-hand-stem">
+    <path
+       d="M832 673 894 613C898 608 903 609 907 613 911 617 912 623 908 628L849 688Z"
+       fill="url(#clock-hand-shading)"
+       id="path41" />
+    <path
+       d="M832 700 884 738C888 742 888 749 884 753 880 757 874 757 869 753L821 711Z"
+       fill="#117df8"
+       id="path42" />
+  </g>
+  <g
+     id="clock-pivot">
+    <path
+       d="M850 691C850 705 840 716 826 716 813 716 803 705 803 691 803 678 813 666 826 666 840 666 850 678 850 691Z"
+       fill="url(#clock-pivot-shading)"
+       id="path43" />
+  </g>
+  <g
+     id="scroll-upper-fold">
+    <path
+       d="M100 542V271C100 206 154 152 219 152L286 151C329 151 361 182 364 220V300L100 542Z"
+       fill="url(#side-loop-shading)"
+       id="path44"
+       style="fill:url(#side-loop-shading)" />
+  </g>
+  <g
+     id="scroll-lower-curl">
+    <path
+       d="M173 696 348 850H208C189 850 173 845 159 838 136 825 122 803 122 775 122 754 132 738 148 723Z"
+       fill="url(#ribbon-lower-shading)"
+       id="path45" />
+  </g>
+  <g
+     id="scroll-lower-fold">
+    <path
+       d="M348 511 380 519 653 788C668 803 676 820 676 837 676 870 647 895 610 895H429C402 895 381 885 361 866L173 696Z"
+       fill="url(#ribbon-lower-shading)"
+       id="path47" />
+  </g>
+  <g
+     id="scroll-diagonal-ribbon">
+    <path
+       d="M519 183H633C651 183 666 194 673 210 680 228 674 246 659 260L148 723C132 738 122 754 122 775 122 801 135 824 157 836 161 839 166 841 172 842 107 844 53 788 53 721V647C53 608 67 577 93 550L460 209C477 193 496 183 519 183Z"
+       fill="url(#ribbon-upper-shading)"
+       id="path46" />
+  </g>
+</svg>
