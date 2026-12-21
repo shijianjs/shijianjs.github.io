@@ -420,6 +420,15 @@
             "en": "Tampermonkey scripts and styles.",
             "zh-Hans": "油猴脚本和 Stylus 样式。"
           }
+        },
+        {
+          "name": "localai-cn-sources",
+          "logo": "/logos/localai-cn-sources.svg",
+          "href": "https://github.com/shijianjs/localai-cn-sources",
+          "description": {
+            "en": "Make LocalAI work in China.",
+            "zh-Hans": "让 LocalAI 在国内可用。"
+          }
         }
       ]
     }

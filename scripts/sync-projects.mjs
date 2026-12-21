@@ -160,6 +160,8 @@ const SECTIONS = [
         '../maven-central-publishing/.idea/icon.svg', false),
       p('dev-agent-skills', 'Agent Skills, installed via npx.', '自用的 Agent Skills。', null, false),
       p('userscripts', 'Tampermonkey scripts and styles.', '油猴脚本和 Stylus 样式。', null, false),
+      p('localai-cn-sources', 'Make LocalAI work in China.', '让 LocalAI 在国内可用。',
+        '../localai-cn-sources/.idea/icon.svg', false),
     ],
   },
 ];
