@@ -91,7 +91,7 @@
         {
           "name": "ktjs-echarts",
           "logo": "/logos/ktjs-echarts.svg",
-          "href": "https://github.com/shijianjs/ktjs-echarts",
+          "href": "https://shijianjs.github.io/ktjs-echarts/",
           "description": {
             "en": "echarts wrappers for Kotlin/JS.",
             "zh-Hans": "echarts 的 Kotlin 封装。"
@@ -424,10 +424,37 @@
         {
           "name": "localai-cn-sources",
           "logo": "/logos/localai-cn-sources.svg",
-          "href": "https://github.com/shijianjs/localai-cn-sources",
+          "href": "https://shijianjs.github.io/localai-cn-sources/",
           "description": {
             "en": "Make LocalAI work in China.",
             "zh-Hans": "让 LocalAI 在国内可用。"
+          }
+        },
+        {
+          "name": "localai-unlimited-svg",
+          "logo": "/logos/localai-unlimited-svg.svg",
+          "href": "https://shijianjs.github.io/localai-unlimited-svg/",
+          "description": {
+            "en": "Unlimited-SVG workbench for LocalAI.",
+            "zh-Hans": "LocalAI 的 Unlimited-SVG 工作台。"
+          }
+        },
+        {
+          "name": "bertie",
+          "logo": "/logos/bertie.svg",
+          "href": "https://github.com/shijianjs/bertie",
+          "description": {
+            "en": "Early Erlang/OTP experiment.",
+            "zh-Hans": "早年的 Erlang/OTP 练习。"
+          }
+        },
+        {
+          "name": "katacoda-scenarios",
+          "logo": "/logos/katacoda-scenarios.svg",
+          "href": "https://github.com/shijianjs/katacoda-scenarios",
+          "description": {
+            "en": "Legacy Katacoda scenarios.",
+            "zh-Hans": "早年的 Katacoda 场景。"
           }
         }
       ]
