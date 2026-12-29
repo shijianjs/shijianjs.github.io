@@ -9,6 +9,7 @@
 // repository otherwise. Logos are read from `../<repo>/...`, so the clones have
 // to sit next to this repository (the second half of the monorepo layout).
 
+import {execFileSync} from 'node:child_process';
 import {copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {dirname, join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -19,6 +20,35 @@ const DATA_FILE = join(ROOT, 'src', 'data', 'projects.json');
 
 const GH = 'https://github.com/shijianjs/';
 const SITE = 'https://shijianjs.github.io/';
+
+// Repositories that must never appear in the navigation, even if a later sync
+// adds them back to SECTIONS. Keep in sync with `BLACKLIST` in
+// shijianjs/scripts/gen_cards.py.
+// All forks of this account are excluded too: queried live via `gh` below, with
+// the current forks listed here as an offline fallback.
+const BLACKLIST = new Set([
+  'bertie',                // early Erlang/OTP experiment
+  'katacoda-scenarios',    // legacy Katacoda scenarios
+  'duckdb-community-extensions',
+  'kotlin-wrappers',
+  'public-image-mirror',
+  'quack-rs',
+  'siyuan-note-bazaar',
+]);
+
+function loadForks() {
+  try {
+    const out = execFileSync('gh', [
+      'repo', 'list', 'shijianjs', '--limit', '200',
+      '--json', 'name,isFork', '--jq', '.[] | select(.isFork) | .name',
+    ], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']});
+    return out.split(/\s+/).filter(Boolean);
+  } catch {
+    return [];
+  }
+}
+
+const EXCLUDED = new Set([...BLACKLIST, ...loadForks()]);
 
 // The Iconify `mdi/github` path, used for projects without a logo of their own.
 const GITHUB_MARK =
@@ -164,8 +194,6 @@ const SECTIONS = [
         '../localai-cn-sources/.idea/icon.svg', true),
       p('localai-unlimited-svg', 'Unlimited-SVG workbench for LocalAI.', 'LocalAI 的 Unlimited-SVG 工作台。',
         '../localai-unlimited-svg/docs/static/img/logo.svg', true),
-      p('bertie', 'Early Erlang/OTP experiment.', '早年的 Erlang/OTP 练习。', null, false),
-      p('katacoda-scenarios', 'Legacy Katacoda scenarios.', '早年的 Katacoda 场景。', null, false),
     ],
   },
 ];
@@ -178,33 +206,39 @@ function main() {
   mkdirSync(LOGO_DIR, {recursive: true});
   mkdirSync(dirname(DATA_FILE), {recursive: true});
 
+  const stale = SECTIONS.flatMap((s) => s.projects.map((p) => p.name))
+    .filter((name) => EXCLUDED.has(name));
+  if (stale.length) console.log('blacklisted (skipped):', stale.join(', '));
+
   let count = 0;
   const sections = SECTIONS.map((section) => ({
     id: section.id,
     title: {en: section.en, 'zh-Hans': section.zh},
-    projects: section.projects.map((project) => {
-      let file;
-      if (project.logo) {
-        const source = join(ROOT, project.logo);
-        if (!existsSync(source)) {
-          throw new Error(`missing logo for ${project.name}: ${source}`);
+    projects: section.projects
+      .filter((project) => !EXCLUDED.has(project.name))
+      .map((project) => {
+        let file;
+        if (project.logo) {
+          const source = join(ROOT, project.logo);
+          if (!existsSync(source)) {
+            throw new Error(`missing logo for ${project.name}: ${source}`);
+          }
+          const ext = project.logo.slice(project.logo.lastIndexOf('.')).toLowerCase();
+          file = `${project.name}${ext}`;
+          copyFileSync(source, join(LOGO_DIR, file));
+        } else {
+          file = `${project.name}.svg`;
+          // Gray, so the mark reads on the light logo chip in both colour modes.
+          writeFileSync(join(LOGO_DIR, file), GITHUB_SVG('#6e7781'));
         }
-        const ext = project.logo.slice(project.logo.lastIndexOf('.')).toLowerCase();
-        file = `${project.name}${ext}`;
-        copyFileSync(source, join(LOGO_DIR, file));
-      } else {
-        file = `${project.name}.svg`;
-        // Gray, so the mark reads on the light logo chip in both colour modes.
-        writeFileSync(join(LOGO_DIR, file), GITHUB_SVG('#6e7781'));
-      }
-      count += 1;
-      return {
-        name: project.name,
-        logo: `/logos/${file}`,
-        href: project.docs ? `${SITE}${project.name}/` : `${GH}${project.name}`,
-        description: {en: project.en, 'zh-Hans': project.zh},
-      };
-    }),
+        count += 1;
+        return {
+          name: project.name,
+          logo: `/logos/${file}`,
+          href: project.docs ? `${SITE}${project.name}/` : `${GH}${project.name}`,
+          description: {en: project.en, 'zh-Hans': project.zh},
+        };
+      }),
   }));
 
   writeFileSync(DATA_FILE, JSON.stringify({sections}, null, 2) + '\n');

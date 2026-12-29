@@ -438,24 +438,6 @@
             "en": "Unlimited-SVG workbench for LocalAI.",
             "zh-Hans": "LocalAI 的 Unlimited-SVG 工作台。"
           }
-        },
-        {
-          "name": "bertie",
-          "logo": "/logos/bertie.svg",
-          "href": "https://github.com/shijianjs/bertie",
-          "description": {
-            "en": "Early Erlang/OTP experiment.",
-            "zh-Hans": "早年的 Erlang/OTP 练习。"
-          }
-        },
-        {
-          "name": "katacoda-scenarios",
-          "logo": "/logos/katacoda-scenarios.svg",
-          "href": "https://github.com/shijianjs/katacoda-scenarios",
-          "description": {
-            "en": "Legacy Katacoda scenarios.",
-            "zh-Hans": "早年的 Katacoda 场景。"
-          }
         }
       ]
     }
