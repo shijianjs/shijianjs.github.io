@@ -379,7 +379,7 @@
         {
           "name": "antdv-next-wc",
           "logo": "/logos/antdv-next-wc.svg",
-          "href": "https://github.com/shijianjs/antdv-next-wc",
+          "href": "https://shijianjs.github.io/antdv-next-wc/",
           "description": {
             "en": "Ant Design Vue as elements.",
             "zh-Hans": "Ant Design Vue 的 Web 组件。"

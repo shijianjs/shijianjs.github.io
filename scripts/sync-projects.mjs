@@ -184,7 +184,7 @@ const SECTIONS = [
     projects: [
       p('oop-react', 'React without hooks.', '不用 hooks 的 React。',
         `../oop-react/${K}/logo.png`, true),
-      p('antdv-next-wc', 'Ant Design Vue as elements.', 'Ant Design Vue 的 Web 组件。', null, false),
+      p('antdv-next-wc', 'Ant Design Vue as elements.', 'Ant Design Vue 的 Web 组件。', null, true),
       p('keepass-github-secrets', 'KeePass fields to GitHub.', '把 KeePass 字段推到 GitHub。', null, false),
       p('maven-central-publishing', 'One Maven Central bundle.', '合并成一次 Maven 发布。',
         '../maven-central-publishing/.idea/icon.svg', false),
