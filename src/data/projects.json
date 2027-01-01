@@ -361,10 +361,37 @@
       ]
     },
     {
-      "id": "apps",
+      "id": "localai",
       "title": {
-        "en": "Apps and tools",
-        "zh-Hans": "应用与工具"
+        "en": "LocalAI",
+        "zh-Hans": "LocalAI"
+      },
+      "projects": [
+        {
+          "name": "localai-cn-sources",
+          "logo": "/logos/localai-cn-sources.svg",
+          "href": "https://shijianjs.github.io/localai-cn-sources/",
+          "description": {
+            "en": "Make LocalAI work in China.",
+            "zh-Hans": "让 LocalAI 在国内可用。"
+          }
+        },
+        {
+          "name": "localai-unlimited-svg",
+          "logo": "/logos/localai-unlimited-svg.svg",
+          "href": "https://shijianjs.github.io/localai-unlimited-svg/",
+          "description": {
+            "en": "Unlimited-SVG workbench for LocalAI.",
+            "zh-Hans": "LocalAI 的 Unlimited-SVG 工作台。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": {
+        "en": "Frontend",
+        "zh-Hans": "前端"
       },
       "projects": [
         {
@@ -385,6 +412,24 @@
             "zh-Hans": "Ant Design Vue 的 Web 组件。"
           }
         },
+        {
+          "name": "userscripts",
+          "logo": "/logos/userscripts.svg",
+          "href": "https://github.com/shijianjs/userscripts",
+          "description": {
+            "en": "Tampermonkey scripts and styles.",
+            "zh-Hans": "油猴脚本和 Stylus 样式。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apps",
+      "title": {
+        "en": "Apps and tools",
+        "zh-Hans": "应用与工具"
+      },
+      "projects": [
         {
           "name": "keepass-github-secrets",
           "logo": "/logos/keepass-github-secrets.svg",
@@ -410,33 +455,6 @@
           "description": {
             "en": "Agent Skills, installed via npx.",
             "zh-Hans": "自用的 Agent Skills。"
-          }
-        },
-        {
-          "name": "userscripts",
-          "logo": "/logos/userscripts.svg",
-          "href": "https://github.com/shijianjs/userscripts",
-          "description": {
-            "en": "Tampermonkey scripts and styles.",
-            "zh-Hans": "油猴脚本和 Stylus 样式。"
-          }
-        },
-        {
-          "name": "localai-cn-sources",
-          "logo": "/logos/localai-cn-sources.svg",
-          "href": "https://shijianjs.github.io/localai-cn-sources/",
-          "description": {
-            "en": "Make LocalAI work in China.",
-            "zh-Hans": "让 LocalAI 在国内可用。"
-          }
-        },
-        {
-          "name": "localai-unlimited-svg",
-          "logo": "/logos/localai-unlimited-svg.svg",
-          "href": "https://shijianjs.github.io/localai-unlimited-svg/",
-          "description": {
-            "en": "Unlimited-SVG workbench for LocalAI.",
-            "zh-Hans": "LocalAI 的 Unlimited-SVG 工作台。"
           }
         }
       ]
